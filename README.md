@@ -1,0 +1,64 @@
+# Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data
+
+This is a **processed-data (derivative) dataset**. It repackages the data and analysis release of Norman Y, Yeagle EM, Khuvis S, Harel M, Mehta AD, Malach R. Hippocampal sharp-wave ripples linked to visual episodic recollection in humans. Science 365(6454):eaax1030 (2019). doi:10.1126/science.aax1030
+(Zenodo [10.5281/zenodo.3259369](https://doi.org/10.5281/zenodo.3259369), version FreeRecallSWRv1.0.0, CC-BY-4.0).
+**Raw recordings are not part of this release**: the release holds the authors' preprocessed hippocampal signals
+(three channels per patient), ripple times, recall-event tables and group-level results, not the full intracranial recordings.
+
+## Study (from the article and its Supplementary Materials)
+15 patients with intracranial electrodes (Northwell Health / Feinstein Institutes) viewed photographs of famous faces and
+places and then freely recalled them aloud. Hippocampal sharp-wave ripples were detected in a CA1/subicular recording site
+(SM Fig. S1); ripple rate, ripple-triggered cortical activity and multivariate patterns of visual cortex were related to
+viewing and recall. Patient 13 had two implantations; the experiment was run twice and the results were collapsed
+(Table S1 note). Ages, sex, language and electrode counts per patient are in `participants.tsv` (Table S1).
+
+## Layout
+- `sub-XX/ieeg/sub-XX_task-<segment>_run-<1|2>_desc-hippocampus_ieeg.vhdr|.vmrk|.eeg` (192 recordings): the hippocampal
+  signals of each task segment, exported from the authors' EEGLAB structures (`hippocampal_signal_for_ripple_detection.mat`,
+  variables `ALLEEG<k>R<run>`), 500 Hz, float32 values unchanged (round-trip exact), bipolar channel labels as given.
+  Segments: counting, faces, places, rest, rest_baseline, stimuli. `_events.tsv` lists the EEGLAB events (picture onsets such as `Face010`/`Place060`,
+  onset = (latency - 1)/500 s; `eeglab_latency` keeps the original sample latency). `_channels.tsv` marks the auxiliary channel.
+  `_electrodes.tsv`/`_coordsystem.json`: coordinates of the contacts forming the bipolar channels, copied from the authors'
+  EEGLAB channel-location content (coordinate space and units not stated in the release, so `Other` / `n/a`).
+  Units: the release does not state them; EEGLAB data are conventionally microvolts.
+- Patient 13: `sub-13/ses-implant1` (authors' SUB13) and `sub-13/ses-implant2` (authors' SUB13b).
+- `sub-XX/ripples/*_ripples.mat`: the authors' ripple-time tables per segment and run (MATLAB `table` objects, byte-identical;
+  open in MATLAB R2018b or later) with ripple statistics (`ripples_stat`: fractions rejected as noise and as interictal discharges) and the time axis.
+- `sub-XX/recall/*_RecallEvents.mat`, `*_stimulilistrun1.mat`, `*_stimulilistrun2.mat`: the authors' recall-event tables
+  (struct `RecallEvents.run1|run2.faces|places`, cell arrays with 4 columns per recall event) and stimulus lists, byte-identical.
+- `group/`: group-level data of each analysis folder, byte-identical (`group/file_map.tsv` maps every file to its zip member and md5):
+  ripple-triggered averages in hippocampus (`RTA_hippocampus.mat`, MATLAB v7.3), in category-selective and all visual channels,
+  multivariate patterns of all visual channels (MVPA / recall decoder), ripple PSTH data, recall and memory-search periods,
+  channels by ROI, colour maps, and the per-patient recall/search durations table. `group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`
+  is the scrubbed version (see below), loadable as before in MATLAB/EEGLAB.
+- `sourcedata/zenodo-3259369/`: `Norman_et_al_2019_data_and_code_zenodo_scrubbed.zip` (all 637 zip members incl. the authors' code
+  and figures), `member_md5.tsv`, the record's `readme.txt` and `record.json`.
+- `code/`: the repackaging and scrubbing scripts.
+
+## Scrubbing (why the original zip is not redistributed)
+The original zip is **not redistributed** here because one member, `Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`,
+carries patient name codes (initials-style codes in the authors' clinical file paths, in the EEGLAB fields `comments`,
+`chaninfo.filename` and `history`) and the recording start date (`etc.T0`). In the zip under `sourcedata/` that member was rewritten:
+each name code was replaced by the subject label (`sub-XX`; `sub-13b` = second implantation of patient 13) and `etc.T0` was reduced to the
+year (`[YYYY 1 1 0 0 0]`); 768 string/date fields changed. Everything else in that file is unchanged: a comparison of all
+50,272 values found 0 differences besides the scrubbed fields, and no code remains (case-insensitive check).
+All other 636 members are byte-identical to the original release: `member_md5.tsv` gives the md5 of every member in the original zip and
+in the scrubbed zip (original zip md5 6da005f0262e9c10b4de224a2cb6657b per Zenodo).
+
+## How to load
+```python
+import mne
+raw = mne.io.read_raw_brainvision("sub-01/ieeg/sub-01_task-faces_run-1_desc-hippocampus_ieeg.vhdr", preload=True)
+```
+MATLAB: `load('group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat')` gives the ALLEEG structures used by the
+authors' scripts (unzip the code from `sourcedata/` and set the paths in `startup_script.m`).
+
+## Ethics approval
+The ethics statement of the article is in the Materials and Methods of the main text, which is behind the Science paywall; it could not be read from an open copy (no PMC/bioRxiv version; the open Supplementary Materials contain figures and Table S1 only). It will be added here verbatim before publication is requested. The Zenodo readme states: "The data does not contain identifying details about the patients, nor voice recordings."
+
+## Funding
+"Supported by U.S.-Israel Binational Foundation grant 2017015 (R.M. and A.D.M.) and a CIFAR Tanenbaum Fellowship (R.M.)." (Norman et al. 2019, Acknowledgments).
+
+## License and citation
+CC-BY-4.0 (Zenodo record). Cite Norman Y, Yeagle EM, Khuvis S, Harel M, Mehta AD, Malach R. Hippocampal sharp-wave ripples linked to visual episodic recollection in humans. Science 365(6454):eaax1030 (2019). doi:10.1126/science.aax1030 and doi:10.5281/zenodo.3259369. Third-party code inside the zip keeps its own licenses
+(EEGLAB-dependent scripts, DRtoolbox, superbar, export_fig; see the record readme).

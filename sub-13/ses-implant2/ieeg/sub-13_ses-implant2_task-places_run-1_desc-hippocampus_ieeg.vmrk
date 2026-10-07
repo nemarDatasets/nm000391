@@ -1,0 +1,18 @@
+Brain Vision Data Exchange Marker File Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-13_ses-implant2_task-places_run-1_desc-hippocampus_ieeg.eeg
+
+[Marker Infos]
+Mk1=New Segment,,1,1,0
+Mk2=Stimulus,-1,2499,1,0
+Mk3=Stimulus,Face030B,3496,1,0
+Mk4=Stimulus,Face070B,13677,1,0
+Mk5=Stimulus,Face040B,23537,1,0
+Mk6=Stimulus,Face020B,36488,1,0
+Mk7=Stimulus,Face010B,42404,1,0
+Mk8=Stimulus,Face060B,51947,1,0
+Mk9=Stimulus,Face070B,72072,1,0
+Mk10=Stimulus,Face020B,73877,1,0
+Mk11=Stimulus,-2,77514,1,0

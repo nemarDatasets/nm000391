@@ -1,0 +1,16 @@
+{
+  "onset": {
+    "Description": "Event onset relative to the first sample: (eeglab_latency - 1) / 500.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "EEGLAB event duration / 500 (0 when the authors stored none).",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "EEGLAB event type as stored by the authors (picture identifiers such as Face010 / Place060; suffix B as in the source; boundary = data discontinuity)."
+  },
+  "eeglab_latency": {
+    "Description": "Original EEGLAB latency in samples (1-based, may be fractional)."
+  }
+}

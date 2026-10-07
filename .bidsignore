@@ -1,0 +1,11 @@
+group
+group/
+group/**
+sub-*/ripples
+sub-*/ripples/**
+sub-*/recall
+sub-*/recall/**
+sub-*/ses-*/ripples
+sub-*/ses-*/ripples/**
+sub-*/ses-*/recall
+sub-*/ses-*/recall/**

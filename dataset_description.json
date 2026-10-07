@@ -1,0 +1,50 @@
+{
+  "Name": "Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data and analysis results",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Yitzhak Norman",
+    "Erin M. Yeagle",
+    "Simon Khuvis",
+    "Michal Harel",
+    "Ashesh D. Mehta",
+    "Rafael Malach"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Norman et al. 2019 analysis pipeline (MATLAB R2018b, EEGLAB 14.1.2, Mass Univariate ERP Toolbox)",
+      "Description": "Authors' preprocessing of the intracranial recordings into EEGLAB structures (bipolar hippocampal montage, 500 Hz), ripple detection (folder name: hamming window, 2-4 SD thresholds, 70-180 Hz ripple band, 20/30 ms duration criteria), ripple-triggered averages, ripple rate/PSTH analyses and multivariate pattern analysis, as released with the article (Zenodo 3259369 readme).",
+      "CodeURL": "https://doi.org/10.5281/zenodo.3259369"
+    },
+    {
+      "Name": "ieeg-nemar repackaging",
+      "Version": "2026-10-07",
+      "Description": "Patient name codes removed from string fields of hippocampal_signal_for_ripple_detection.mat (and EEGLAB etc.T0 reduced to the year) with a structure-preserving MAT-v5 rewriter; hippocampal signals exported per subject/segment to BrainVision float32 (values unchanged) with events/channels; other files copied byte-for-byte. Scripts in code/."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.3259369",
+      "Version": "FreeRecallSWRv1.0.0"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Norman Y, Yeagle EM, Khuvis S, Harel M, Mehta AD, Malach R. Hippocampal sharp-wave ripples linked to visual episodic recollection in humans. Science 365(6454):eaax1030 (2019). doi:10.1126/science.aax1030, and the data/code release doi:10.5281/zenodo.3259369.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1126/science.aax1030",
+    "https://doi.org/10.5281/zenodo.3259369",
+    "https://www.science.org/doi/suppl/10.1126/science.aax1030/suppl_file/aax1030_norman_sm.pdf"
+  ],
+  "Keywords": [
+    "intracranial EEG",
+    "hippocampus",
+    "sharp-wave ripples",
+    "episodic memory",
+    "free recall",
+    "visual cortex",
+    "derivative"
+  ],
+  "Funding": [
+    "Supported by U.S.-Israel Binational Foundation grant 2017015 (R.M. and A.D.M.) and a CIFAR Tanenbaum Fellowship (R.M.)."
+  ]
+}

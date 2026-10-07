@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateSystemDescription": "Coordinates of the contacts used in the bipolar hippocampal channels, copied from the authors' EEGLAB chaninfo (content of their channel_location.sfp). The release does not state the coordinate space or units.",
+  "iEEGCoordinateUnits": "n/a"
+}

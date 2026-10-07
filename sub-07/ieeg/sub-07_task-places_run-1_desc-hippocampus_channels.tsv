@@ -1,0 +1,4 @@
+name	type	units	low_cutoff	high_cutoff	status	description
+RDh2-RDh6	SEEG	µV	n/a	n/a	good	bipolar hippocampal derivation as provided by the authors
+CREF	MISC	µV	n/a	n/a	good	auxiliary channel "CREF" as provided by the authors (EEGLAB type aux)
+IED	SEEG	µV	n/a	n/a	good	bipolar hippocampal derivation as provided by the authors

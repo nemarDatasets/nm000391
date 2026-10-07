@@ -1,0 +1,13 @@
+{
+  "TaskName": "stimuli",
+  "TaskDescription": "Segment \"stimuli\" (run 2) of the free-recall experiment of Norman et al. 2019 (rest baseline, picture viewing, distractor/counting and free recall phases; see README).",
+  "SamplingFrequency": 500.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "bipolar (hippocampal bipolar montage, authors' preprocessing)",
+  "SEEGChannelCount": 2,
+  "MiscChannelCount": 1,
+  "RecordingDuration": 138.218,
+  "RecordingType": "continuous",
+  "Description": "Hippocampal signals used for ripple detection, exported from the authors' EEGLAB structures (variable ALLEEG3R2 of hippocampal_signal_for_ripple_detection.mat); float32 values unchanged."
+}

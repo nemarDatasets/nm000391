@@ -1,0 +1,34 @@
+{
+  "paper_subject_id": {
+    "Description": "Subject folder name in the authors' release (SUB13b = second implantation of patient 13, here ses-implant2)."
+  },
+  "age": {
+    "Description": "Age in years (Table S1, Norman et al. 2019 Supplementary Materials).",
+    "Units": "year"
+  },
+  "sex": {
+    "Description": "Sex (Table S1).",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
+  },
+  "language": {
+    "Description": "Language of the task (Table S1 \"Lang\")."
+  },
+  "n_implants": {
+    "Description": "Number of implantations (Table S1; patient 13 had two)."
+  },
+  "n_analyzed_recording_sites": {
+    "Description": "Total analyzed recording sites (Table S1)."
+  },
+  "n_visually_responsive_sites": {
+    "Description": "Visually-responsive sites (Table S1)."
+  },
+  "n_face_selective_sites": {
+    "Description": "Category-selective visual sites, faces (Table S1)."
+  },
+  "n_place_selective_sites": {
+    "Description": "Category-selective visual sites, places (Table S1)."
+  }
+}
