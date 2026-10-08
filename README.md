@@ -53,8 +53,15 @@ raw = mne.io.read_raw_brainvision("sub-01/ieeg/sub-01_task-faces_run-1_desc-hipp
 MATLAB: `load('group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat')` gives the ALLEEG structures used by the
 authors' scripts (unzip the code from `sourcedata/` and set the paths in `startup_script.m`).
 
-## Ethics approval
-The ethics statement of the article is in the Materials and Methods of the main text, which is behind the Science paywall; it could not be read from an open copy (no PMC/bioRxiv version; the open Supplementary Materials contain figures and Table S1 only). It will be added here verbatim before publication is requested. The Zenodo readme states: "The data does not contain identifying details about the patients, nor voice recordings."
+## Ethics
+
+Norman et al. (2019), Materials and Methods (verbatim):
+
+> The study was conducted according to the latest version of the Declaration of Helsinki, and all participants provided a fully informed consent according to NIH guidelines, as monitored by the institutional review board at the Feinstein Institute for Medical Research.
+
+Norman Y, Yeagle EM, Khuvis S, Harel M, Mehta AD, Malach R (2019). Hippocampal sharp-wave ripples linked to visual episodic recollection in humans. Science 365(6454):eaax1030. https://doi.org/10.1126/science.aax1030.
+
+The Zenodo readme (doi:10.5281/zenodo.3259369) states: "The data does not contain identifying details about the patients, nor voice recordings."
 
 ## Funding
 "Supported by U.S.-Israel Binational Foundation grant 2017015 (R.M. and A.D.M.) and a CIFAR Tanenbaum Fellowship (R.M.)." (Norman et al. 2019, Acknowledgments).
