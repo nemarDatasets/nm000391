@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data and analysis results",
+  "description": "This derivative dataset repackages the processed intracranial EEG data and analysis release accompanying Norman et al. (2019). Fifteen epilepsy patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. The release includes hippocampal bipolar signals, detected sharp-wave ripple times, recall-event tables and group-level results relating ripple rate, ripple-triggered cortical activity and visual cortex multivariate patterns to viewing and recall. Raw full recordings are not included.",
+  "methods_description": "Intracranial recordings from 15 patients were preprocessed into EEGLAB structures with a bipolar hippocampal montage at 500 Hz. Ripples were detected in a CA1/subicular site in the 70-180 Hz band using SD thresholds and duration criteria. Analyses included ripple-triggered averages, ripple rate and PSTH analyses, and multivariate pattern analysis. Signals were exported to BrainVision format, and patient identifiers were scrubbed from one MAT file.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Yitzhak Norman": {
       "orcid": "0000-0002-7401-5411",
@@ -24,6 +29,28 @@
       "orcid": "0000-0002-2869-680X"
     }
   },
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "Hippocampus",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
+    },
+    {
+      "term": "sharp-wave ripples"
+    },
+    {
+      "term": "episodic memory"
+    },
+    {
+      "term": "free recall"
+    },
+    {
+      "term": "visual cortex"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.3259369",
@@ -56,14 +83,11 @@
       "award_title": "Tanenbaum Fellowship"
     }
   ],
-  "title": "Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data and analysis results",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "6.61 GB (521 files)"
   ],
@@ -80,29 +104,5 @@
     ".vmrk",
     ".zip"
   ],
-  "description": "This derivative dataset repackages processed intracranial EEG data and analysis results from Norman et al. (2019). Fifteen epilepsy patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. It contains preprocessed bipolar hippocampal signals (500 Hz), detected sharp-wave ripple times, recall-event tables and group-level results relating ripples to visual cortex activity during viewing and recall. Raw full intracranial recordings are not included.",
-  "methods_description": "Patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. Hippocampal sharp-wave ripples were detected in a CA1/subicular bipolar channel (70-180 Hz band, SD thresholds, duration criteria) using MATLAB and EEGLAB. Ripple-triggered averages, ripple rate/PSTH analyses and multivariate pattern analysis of visual cortex were then performed. Signals were exported to BrainVision format, and patient identifiers were scrubbed from one MAT file.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "Hippocampus",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
-    },
-    {
-      "term": "sharp-wave ripples"
-    },
-    {
-      "term": "episodic memory"
-    },
-    {
-      "term": "free recall"
-    },
-    {
-      "term": "visual cortex"
-    }
-  ],
-  "source_hash": "9b89ebcc79521160237dd4e8a0c604cd9cf540bad2b55814b01c1ff026f9ee9a"
+  "source_hash": "9fdfa487a49752c8a90cc5893957741c9e26fbc636de4f19794bc5910fda09b5"
 }
