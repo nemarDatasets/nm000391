@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data and analysis results",
-  "description": "This derivative dataset repackages the processed intracranial EEG data and analysis release accompanying Norman et al. (2019). Fifteen epilepsy patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. The release includes hippocampal bipolar signals, detected sharp-wave ripple times, recall-event tables and group-level results relating ripple rate, ripple-triggered cortical activity and visual cortex multivariate patterns to viewing and recall. Raw full recordings are not included.",
-  "methods_description": "Intracranial recordings from 15 patients were preprocessed into EEGLAB structures with a bipolar hippocampal montage at 500 Hz. Ripples were detected in a CA1/subicular site in the 70-180 Hz band using SD thresholds and duration criteria. Analyses included ripple-triggered averages, ripple rate and PSTH analyses, and multivariate pattern analysis. Signals were exported to BrainVision format, and patient identifiers were scrubbed from one MAT file.",
+  "title": "Norman-2019-hippocampal-10.1126/science.aax1030",
+  "description": "A processed (derivative) intracranial EEG dataset repackaging the data release for Norman et al. (2019), in which 15 epilepsy patients viewed photographs of famous faces and places and then freely recalled them aloud. It contains preprocessed hippocampal bipolar signals, detected sharp-wave ripple times, recall-event tables and group-level results relating hippocampal ripples to visual cortex activity during viewing and episodic recall. Raw full intracranial recordings are not included, and patient identifiers were scrubbed from the files.",
+  "methods_description": "Intracranial recordings from patients with implanted electrodes were preprocessed in EEGLAB into a bipolar hippocampal montage sampled at 500 Hz. Ripples were detected in the 70-180 Hz band using SD thresholds and duration criteria. Analyses included ripple-triggered averages, ripple rate/PSTH, and multivariate pattern analysis of visual cortex channels during picture viewing and free recall.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -102,7 +102,8 @@
     ".txt",
     ".vhdr",
     ".vmrk",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "9fdfa487a49752c8a90cc5893957741c9e26fbc636de4f19794bc5910fda09b5"
+  "source_hash": "e814443bc716d5d5f25fcc32d9075e69497887c5e1909d57d488a78cd1f23cde"
 }
