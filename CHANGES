@@ -1,2 +1,6 @@
+1.0.1 2026-10-21
+  - Band-pass filters documented: channels.tsv low/high cut-offs (70-180 Hz hippocampal and CREF, 25-60 Hz IED) and channel
+    descriptions, SoftwareFilters in the 192 ieeg.json files, README line.
+
 1.0.0 2026-10-07
   - Processed-data release of Zenodo 3259369 (FreeRecallSWRv1.0.0): name codes scrubbed, hippocampal signals as BrainVision, per-subject and group files.
