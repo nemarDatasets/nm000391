@@ -211,13 +211,19 @@ def main():
                 erows.append([f'{(lat - 1) / fs:.6f}', f'{dur / fs:.6f}', str(ev.type), f'{lat:g}'])
             wt(base + '_events.tsv', ['onset', 'duration', 'trial_type', 'eeglab_latency'], erows)
             wt(base + '_channels.tsv', ['name', 'type', 'units', 'low_cutoff', 'high_cutoff', 'status', 'description'],
-               [[lab, 'SEEG' if ty != 'aux' else 'MISC', 'µV', 'n/a', 'n/a', 'good',
-                 'bipolar hippocampal derivation as provided by the authors' if ty != 'aux' else f'auxiliary channel "{lab}" as provided by the authors (EEGLAB type aux)']
+               # Oct 2026 (Julien-feedback; nm000391 PR #1 + jfb1030): authors' band-pass per channel
+               # (detect_SWR_events_in_hippocampus.m: hippocampal and CREF 70-180 Hz, IED 25-60 Hz); IED is a derived
+               # detection signal of the hippocampal channel, not a separate contact -> MISC.
+               [[lab, 'MISC' if (ty == 'aux' or lab == 'IED') else 'SEEG', 'µV', 25 if lab == 'IED' else 70, 60 if lab == 'IED' else 180, 'good',
+                 ('hippocampal signal in the 25-60 Hz IED band, used by the authors to detect interictal discharges' if lab == 'IED' else
+                  'common average of all iEEG channels, 70-180 Hz ripple band (authors\' control signal for ripple detection; EEGLAB type aux)' if lab == 'CREF' else
+                  'bipolar hippocampal (CA1/subiculum) derivation, 70-180 Hz ripple band, as provided by the authors' if ty != 'aux' else
+                  f'auxiliary channel "{lab}" as provided by the authors (EEGLAB type aux)')]
                 for lab, ty in zip(labels, types)])
             wj(base + '_ieeg.json', {
                 'TaskName': task, 'TaskDescription': f'Segment "{cond}" (run {run}) of the free-recall experiment of Norman et al. 2019 (rest baseline, picture viewing, distractor/counting and free recall phases; see README).',
-                'SamplingFrequency': fs, 'PowerLineFrequency': 60, 'SoftwareFilters': 'n/a', 'iEEGReference': 'bipolar (hippocampal bipolar montage, authors\' preprocessing)',
-                'SEEGChannelCount': sum(1 for t in types if t != 'aux'), 'MiscChannelCount': sum(1 for t in types if t == 'aux'),
+                'SamplingFrequency': fs, 'PowerLineFrequency': 60, 'SoftwareFilters': {'AuthorsBandpass': {'Description': "Authors' preprocessing (Ripple_detection/detect_SWR_events_in_hippocampus.m): the hippocampal channel and CREF (common average of all iEEG channels) are band-passed to the 70-180 Hz ripple band, IED to the 25-60 Hz IED band; per-channel cut-offs in channels.tsv."}}, 'iEEGReference': 'bipolar (hippocampal bipolar montage, authors\' preprocessing)',
+                'SEEGChannelCount': sum(1 for l, t in zip(labels, types) if t != 'aux' and l != 'IED'), 'MiscChannelCount': sum(1 for l, t in zip(labels, types) if t == 'aux' or l == 'IED'),
                 'RecordingDuration': npt / fs, 'RecordingType': 'continuous',
                 'Description': 'Hippocampal signals used for ripple detection, exported from the authors\' EEGLAB structures (variable ' + k + ' of hippocampal_signal_for_ripple_detection.mat); float32 values unchanged.'})
             # round-trip: re-read the binary

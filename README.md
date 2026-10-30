@@ -72,3 +72,9 @@ The Zenodo readme (doi:10.5281/zenodo.3259369) states: "The data does not contai
 ## License and citation
 CC-BY-4.0 (Zenodo record). Cite Norman Y, Yeagle EM, Khuvis S, Harel M, Mehta AD, Malach R. Hippocampal sharp-wave ripples linked to visual episodic recollection in humans. Science 365(6454):eaax1030 (2019). doi:10.1126/science.aax1030 and doi:10.5281/zenodo.3259369. Third-party code inside the zip keeps its own licenses
 (EEGLAB-dependent scripts, DRtoolbox, superbar, export_fig; see the record readme).
+
+## Channel types of the three signals (Oct 2026)
+Each recording holds one hippocampal bipolar derivation (type SEEG) and two signals derived by the authors for ripple
+detection, both typed MISC: `CREF` (common average of all iEEG channels, 70-180 Hz) and `IED` (the hippocampal signal in
+the 25-60 Hz band, used to detect interictal discharges; authors' `detect_SWR_events_in_hippocampus.m`, lines 4-6). `IED`
+was typed SEEG before; it is not a separate contact, so `SEEGChannelCount` is now 1 per recording. Values unchanged.
