@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hippocampal sharp-wave ripples and visual episodic recollection in humans: processed iEEG data and analysis results (Norman-2019-hippocampal-10.1126/science.aax1030)",
-  "description": "This derivative dataset repackages the processed intracranial EEG data and analysis results from a study of hippocampal sharp-wave ripples and visual episodic recollection in 15 patients with implanted electrodes. Participants viewed photographs of famous faces and places and then freely recalled them aloud. The release contains hippocampal bipolar signals, ripple time tables, recall-event tables and group-level results relating ripple rate and visual cortex activity patterns to viewing and recall. Raw full intracranial recordings are not included, and patient identifiers were scrubbed from one file.",
-  "methods_description": "Patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. Hippocampal sharp-wave ripples were detected in a CA1/subicular bipolar channel (70-180 Hz ripple band, SD-based thresholds). Signals were preprocessed in EEGLAB at 500 Hz. Analyses included ripple-triggered averages, ripple PSTH and multivariate pattern analysis of visual cortex channels.",
+  "description": "This derivative dataset repackages the processed intracranial EEG data and analysis results from Norman et al. (2019). Fifteen patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. It provides preprocessed hippocampal signals (bipolar, 500 Hz), detected sharp-wave ripple times, recall-event tables, and group-level results relating ripples to visual cortex activity during viewing and recall. Raw full intracranial recordings are not included, and patient identifiers were scrubbed from the original release.",
+  "methods_description": "Patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. Hippocampal signals from a CA1/subicular site were band-passed (70-180 Hz ripple band) and ripples were detected using 2-4 SD thresholds with 20/30 ms duration criteria. Analyses included ripple-triggered averages, ripple rate/PSTH, and multivariate pattern analysis of visual cortex. Signals were exported to BrainVision format with BIDS events and channels files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -34,23 +34,21 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "sharp-wave ripples"
-    },
-    {
       "term": "Hippocampus",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
     },
     {
-      "term": "Episodic memory"
+      "term": "sharp-wave ripples"
+    },
+    {
+      "term": "episodic memory"
     },
     {
       "term": "free recall"
     },
     {
-      "term": "Visual Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
+      "term": "visual cortex"
     }
   ],
   "related_identifiers": [
@@ -107,5 +105,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "e0efe55d0fffe695de331101fab3f4da9022989a74a161128ff78cf315be0a25"
+  "source_hash": "e2e6647390a6b3701d93f11f49f3fd5f7dff31a1be6712953b5aef6e9401c89e"
 }
