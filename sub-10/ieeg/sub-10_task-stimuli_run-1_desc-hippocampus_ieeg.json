@@ -9,8 +9,8 @@
     }
   },
   "iEEGReference": "bipolar (hippocampal bipolar montage, authors' preprocessing)",
-  "SEEGChannelCount": 2,
-  "MiscChannelCount": 1,
+  "SEEGChannelCount": 1,
+  "MiscChannelCount": 2,
   "RecordingDuration": 138.082,
   "RecordingType": "continuous",
   "Description": "Hippocampal signals used for ripple detection, exported from the authors' EEGLAB structures (variable ALLEEG3R1 of hippocampal_signal_for_ripple_detection.mat); float32 values unchanged."

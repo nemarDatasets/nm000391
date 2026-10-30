@@ -1,4 +1,4 @@
 name	type	units	low_cutoff	high_cutoff	status	description
 LDa3-LDa7	SEEG	µV	70	180	good	bipolar hippocampal (CA1/subiculum) derivation, 70-180 Hz ripple band, as provided by the authors
 CREF	MISC	µV	70	180	good	common average of all iEEG channels, 70-180 Hz ripple band (authors' control signal for ripple detection; EEGLAB type aux)
-IED	SEEG	µV	25	60	good	hippocampal signal in the 25-60 Hz IED band, used by the authors to detect interictal discharges
+IED	MISC	µV	25	60	good	hippocampal signal in the 25-60 Hz IED band, used by the authors to detect interictal discharges
