@@ -21,6 +21,9 @@ viewing and recall. Patient 13 had two implantations; the experiment was run twi
   `_electrodes.tsv`/`_coordsystem.json`: coordinates of the contacts forming the bipolar channels, copied from the authors'
   EEGLAB channel-location content (coordinate space and units not stated in the release, so `Other` / `n/a`).
   Units: the release does not state them; EEGLAB data are conventionally microvolts.
+  Filters: the signals are band-passed, not broadband. The hippocampal channel and `CREF` (common average of all iEEG
+  channels) carry the 70-180 Hz ripple band, `IED` the 25-60 Hz band used to detect interictal discharges (authors'
+  `detect_SWR_events_in_hippocampus.m`; measured over all 192 recordings: at least 98% and 97% of the power in-band).
 - Patient 13: `sub-13/ses-implant1` (authors' SUB13) and `sub-13/ses-implant2` (authors' SUB13b).
 - `sub-XX/ripples/*_ripples.mat`: the authors' ripple-time tables per segment and run (MATLAB `table` objects, byte-identical;
   open in MATLAB R2018b or later) with ripple statistics (`ripples_stat`: fractions rejected as noise and as interictal discharges) and the time axis.

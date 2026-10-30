@@ -3,7 +3,11 @@
   "TaskDescription": "Segment \"rest_baseline\" (run 2) of the free-recall experiment of Norman et al. 2019 (rest baseline, picture viewing, distractor/counting and free recall phases; see README).",
   "SamplingFrequency": 500.00001599937036,
   "PowerLineFrequency": 60,
-  "SoftwareFilters": "n/a",
+  "SoftwareFilters": {
+    "AuthorsBandpass": {
+      "Description": "Authors' preprocessing (Ripple_detection/detect_SWR_events_in_hippocampus.m): the hippocampal channel and CREF (common average of all iEEG channels) are band-passed to the 70-180 Hz ripple band, IED to the 25-60 Hz IED band; per-channel cut-offs in channels.tsv."
+    }
+  },
   "iEEGReference": "bipolar (hippocampal bipolar montage, authors' preprocessing)",
   "SEEGChannelCount": 2,
   "MiscChannelCount": 1,
