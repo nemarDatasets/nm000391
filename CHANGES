@@ -1,3 +1,7 @@
+1.0.2 2026-11-25
+  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Hippocampal sharp-wave ripples and visual episodic recollection in humans: processed iEEG data and analysis results'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
+  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+
 1.0.1 2026-10-21
   - Band-pass filters documented: channels.tsv low/high cut-offs (70-180 Hz hippocampal and CREF, 25-60 Hz IED) and channel
     descriptions, SoftwareFilters in the 192 ieeg.json files, README line.
