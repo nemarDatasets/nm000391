@@ -48,6 +48,10 @@ year (`[YYYY 1 1 0 0 0]`); 768 string/date fields changed. Everything else in th
 All other 636 members are byte-identical to the original release: `member_md5.tsv` gives the md5 of every member in the original zip and
 in the scrubbed zip (original zip md5 6da005f0262e9c10b4de224a2cb6657b per Zenodo).
 
+## Known issues
+
+**Faces/places labels of the recall segments (2026-11-26; reported in nemarDatasets/nm000391#2 by J. Gadonneix).** The BIDS task labels `faces` and `places` of the recall segments were taken from the authors' EEGLAB setnames (`SUBxx_freerecall_<faces|places>_<run>_...`). The picture identifiers in the `_events.tsv` files belong to the opposite category: over all 16 sessions (15 participants; sub-13 has two implantations), the 32 `task-faces` recall segments hold 167 `Place` and 9 `Face` picture events and the 32 `task-places` segments hold 189 `Face` and 26 `Place` picture events; in 60 of 64 segments the more frequent picture category is the opposite of the task label (the other 4 have no majority). The reporter further finds that the authors' `sub-XX/recall/*_RecallEvents.mat` tables and the label of the ripple tables `sub-XX/ripples/*_task-<faces|places>_*` show the same swap; that part was not re-checked for this note. The picture IDs (`trial_type`) are unaffected. The labels, file names and BrainVision headers are left as released (they match the authors' setnames and ripple-table names), so read `task-faces` as the segment the authors named "faces", whose picture events are places, and `task-places` as the segment named "places", whose events are faces, until the segments are relabelled.
+
 ## How to load
 ```python
 import mne
