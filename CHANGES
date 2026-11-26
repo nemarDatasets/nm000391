@@ -1,3 +1,6 @@
+1.0.3 2026-11-26
+  - README.md: new 'Known issues' section documenting that the faces/places task labels of the recall segments (from the authors' setnames) are opposite to the picture categories in their events.tsv (nemarDatasets/nm000391#2). Labels, file names, headers and recordings unchanged.
+
 1.0.2 2026-11-25
   - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Hippocampal sharp-wave ripples and visual episodic recollection in humans: processed iEEG data and analysis results'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
   - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
