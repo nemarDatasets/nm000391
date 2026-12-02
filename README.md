@@ -34,8 +34,7 @@ viewing and recall. Patient 13 had two implantations; the experiment was run twi
   multivariate patterns of all visual channels (MVPA / recall decoder), ripple PSTH data, recall and memory-search periods,
   channels by ROI, colour maps, and the per-patient recall/search durations table. `group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`
   is the scrubbed version (see below), loadable as before in MATLAB/EEGLAB.
-- `sourcedata/zenodo-3259369/`: `Norman_et_al_2019_data_and_code_zenodo_scrubbed.zip` (all 637 zip members incl. the authors' code
-  and figures), `member_md5.tsv`, the record's `readme.txt` and `record.json`.
+- `sourcedata/zenodo-3259369/`: `member_md5.tsv`, the record's `readme.txt` and `record.json`. The scrubbed source archive `Norman_et_al_2019_data_and_code_zenodo_scrubbed.zip` was removed from HEAD in version 1.0.5 (not included in this copy) because it bundled third-party `.DS_Store` tooling files and `.png`/`.pdf` figures; all unpacked per-subject BrainVision/MAT files and group MAT files remain in `sub-*/` and `group/`, and the original release stays at Zenodo `10.5281/zenodo.3259369`.
 - `code/`: the repackaging and scrubbing scripts.
 
 ## Scrubbing (why the original zip is not redistributed)
@@ -87,11 +86,15 @@ was typed SEEG before; it is not a separate contact, so `SEEGChannelCount` is no
 
 Yitzhak Norman, Erin M. Yeagle, Simon Khuvis, Michal Harel, Ashesh D. Mehta, Rafael Malach. "Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data". https://doi.org/10.5281/zenodo.3259369. This deposit is a signal-identical BIDS conversion of that release.
 
+## Conversion
+
+- Derivative BIDS packaging of Zenodo `10.5281/zenodo.3259369` (`FreeRecallSWRv1.0.0`): hippocampal bipolar signals (3 channels, 500 Hz) exported losslessly as float32 BrainVision runs (`sub-*/ieeg/`, 192 recordings across 15 participants / 16 implant sessions), alongside unpacked per-subject ripple/recall tables (`sub-*/ripples/`, `sub-*/recall/`) and scrubbed group MAT files (`group/`).
+
 ## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
-- Ethics approvals recorded in dataset_description.json: Institutional review board of the Feinstein Institute for Medical Research; fully informed consent according to NIH guidelines; Declaration of Helsinki. Quoted from Norman et al. 2019, Science 365:eaax1030, doi:10.1126/science.aax1030, Materials and Methods: "The study was conducted according to the latest version of the Declaration of Helsinki, and all participants provided a fully informed consent according to NIH guidelines, as monitored by the institutional review board at the Feinstein Institute for Medical Research.".
+- Licence recorded for this deposit: CC-BY-4.0, matching Zenodo record 10.5281/zenodo.3259369 (CC-BY-4.0).
+- Ethics approvals recorded in dataset_description.json: Institutional review board of the Feinstein Institute for Medical Research; fully informed consent according to NIH guidelines; Declaration of Helsinki (Norman et al. 2019, Science 365:eaax1030, doi:10.1126/science.aax1030).
 
 ## At a glance
 
-- 15 participant(s); task(s): counting, faces, places, rest, restbaseline, stimuli (conversion is signal-identical; details in Conversion below).
+- 15 participant(s) (16 implant sessions); 192 BrainVision iEEG recording(s) (3 channels, 500 Hz); task(s): counting, faces, places, rest, restbaseline, stimuli (conversion is signal-identical; details in Conversion above).

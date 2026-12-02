@@ -1,3 +1,8 @@
+1.0.5 2026-12-02
+  - Version set to unused release version 1.0.5 (resolving prior v1.0.3 tag collision; existing tags v1.0.1 and v1.0.3 preserved, SourceDatasets DOI 10.5281/zenodo.3259369 retained).
+  - sourcedata/zenodo-3259369/Norman_et_al_2019_data_and_code_zenodo_scrubbed.zip removed from HEAD so no bundled .DS_Store tooling debris or .png/.pdf figures remain in HEAD (all unpacked BrainVision, ripple, recall, and group MAT files remain in the tree).
+  - README.md: added Conversion section and removed false no-licence boilerplate for this CC-BY-4.0 release.
+
 1.0.4 2026-12-02
   - Enrichment: Name set to the author deposit title.
   - Enrichment: SourceDatasets DOI bare.
