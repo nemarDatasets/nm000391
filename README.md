@@ -82,3 +82,16 @@ Each recording holds one hippocampal bipolar derivation (type SEEG) and two sign
 detection, both typed MISC: `CREF` (common average of all iEEG channels, 70-180 Hz) and `IED` (the hippocampal signal in
 the 25-60 Hz band, used to detect interictal discharges; authors' `detect_SWR_events_in_hippocampus.m`, lines 4-6). `IED`
 was typed SEEG before; it is not a separate contact, so `SEEGChannelCount` is now 1 per recording. Values unchanged.
+
+## Citation and contact
+
+Yitzhak Norman, Erin M. Yeagle, Simon Khuvis, Michal Harel, Ashesh D. Mehta, Rafael Malach. "Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data". https://doi.org/10.5281/zenodo.3259369. This deposit is a signal-identical BIDS conversion of that release.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Institutional review board of the Feinstein Institute for Medical Research; fully informed consent according to NIH guidelines; Declaration of Helsinki. Quoted from Norman et al. 2019, Science 365:eaax1030, doi:10.1126/science.aax1030, Materials and Methods: "The study was conducted according to the latest version of the Declaration of Helsinki, and all participants provided a fully informed consent according to NIH guidelines, as monitored by the institutional review board at the Feinstein Institute for Medical Research.".
+
+## At a glance
+
+- 15 participant(s); task(s): counting, faces, places, rest, restbaseline, stimuli (conversion is signal-identical; details in Conversion below).
