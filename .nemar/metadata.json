@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Hippocampal sharp-wave ripples and visual episodic recollection in humans: processed iEEG data and analysis results",
-  "description": "A derivative dataset repackaging the processed intracranial EEG data and analysis results from Norman et al. (2019). Fifteen epilepsy patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. The release contains preprocessed hippocampal signals (bipolar channels, 500 Hz), detected sharp-wave ripple times, recall-event tables and group-level results relating hippocampal ripples to visual cortex activity during episodic recollection.",
-  "methods_description": "Intracranial recordings from patients at Northwell Health / Feinstein Institutes during a visual free-recall task with famous faces and places. Hippocampal signals from a CA1/subicular site were preprocessed in EEGLAB (bipolar montage, 500 Hz, ripple band 70-180 Hz) and sharp-wave ripples were detected by thresholding. Ripple-triggered averages, ripple rate/PSTH analyses and multivariate pattern analysis were then computed. Signals were exported to BrainVision format and patient identifiers were scrubbed.",
+  "title": "Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data",
+  "description": "Processed intracranial EEG data from 15 epilepsy patients who viewed photographs of famous faces and places and then freely recalled them aloud. The derivative release repackages the authors' preprocessed hippocampal signals (bipolar montage, 500 Hz), ripple detection times, recall-event tables and group-level results from Norman et al. 2019. These data support analyses linking hippocampal sharp-wave ripples to visual episodic recollection. Raw full intracranial recordings are not included.",
+  "methods_description": "Patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. Hippocampal sharp-wave ripples were detected in a CA1/subicular recording site in the 70-180 Hz band. Signals were preprocessed into EEGLAB structures at 500 Hz and exported to BrainVision format. Ripple rate, ripple-triggered cortical activity and multivariate patterns of visual cortex were related to viewing and recall.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -105,5 +105,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "010688ff6c86089b4543ac0cba42f19adc474a51da9948314d7535e71f7af9f0"
+  "source_hash": "6e2601776ce0c47ae7649d7fc193c771a8175de93a6c6f2b1e11f2337114e485"
 }
