@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data",
-  "description": "A processed (derivative) intracranial EEG dataset repackaging the data release of Norman et al. (2019) on hippocampal sharp-wave ripples and visual episodic recollection. Fifteen patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. The release contains preprocessed bipolar hippocampal signals, detected ripple times, recall-event tables and group-level results. Raw full intracranial recordings are not included.",
-  "methods_description": "Patients with intracranial electrodes viewed famous face and place photographs and freely recalled them aloud. Hippocampal sharp-wave ripples were detected in a CA1/subicular bipolar channel (70-180 Hz ripple band, sampled at 500 Hz) using EEGLAB-based MATLAB pipelines. Ripple rate, ripple-triggered cortical activity and multivariate patterns of visual cortex were related to viewing and recall. Signals were exported to BrainVision format with events and channel files.",
+  "description": "A BIDS derivative dataset of processed intracranial EEG (iEEG) from 15 epilepsy patients who viewed photographs of famous faces and places and then freely recalled them aloud. It contains hippocampal bipolar signals (500 Hz) sampled during task segments, ripple-time tables, recall-event tables and group-level results. These support analyses relating hippocampal sharp-wave ripples to visual cortex activity during episodic recollection. Raw full intracranial recordings are not included.",
+  "methods_description": "Patients with intracranial electrodes viewed photographs of famous faces and places and freely recalled them aloud. Hippocampal sharp-wave ripples were detected in a CA1/subicular bipolar channel (70-180 Hz band, with an interictal discharge channel at 25-60 Hz). Signals were exported from EEGLAB structures to BrainVision format at 500 Hz, and patient identifiers were scrubbed.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -34,6 +34,9 @@
       "term": "intracranial EEG"
     },
     {
+      "term": "iEEG"
+    },
+    {
       "term": "Hippocampus",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D006624"
@@ -42,7 +45,9 @@
       "term": "sharp-wave ripples"
     },
     {
-      "term": "episodic memory"
+      "term": "Memory, Episodic",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D061212"
     },
     {
       "term": "free recall"
@@ -71,6 +76,11 @@
       "identifier": "https://nemar.org/dataset/nm000391",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.3259368",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "funding_references": [
@@ -79,8 +89,7 @@
       "award_number": "2017015"
     },
     {
-      "funder_name": "CIFAR",
-      "award_title": "Tanenbaum Fellowship"
+      "funder_name": "CIFAR Tanenbaum Fellowship"
     }
   ],
   "resource_type_general": "Dataset",
@@ -104,5 +113,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "6b14ce3dbcf965725fac0099d87bde11a141ed9223efb3cc5993fe9c72fd8c8d"
+  "source_hash": "0df5b5a5ffff13024c856e7e81948338a91af0a93c42db85f7fab66b16fc0758"
 }
