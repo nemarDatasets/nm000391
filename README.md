@@ -1,5 +1,8 @@
 # Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data
 
+## What this dataset is
+
+BIDS (derivative) iEEG dataset: Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data. This deposit contains 15 participant(s); 2 session label(s); 192 iEEG recording(s); task(s): counting, faces, places, rest, restbaseline, stimuli. Source record: https://zenodo.org/records/3259369.
 This is a **processed-data (derivative) dataset**. It repackages the data and analysis release of Norman Y, Yeagle EM, Khuvis S, Harel M, Mehta AD, Malach R. Hippocampal sharp-wave ripples linked to visual episodic recollection in humans. Science 365(6454):eaax1030 (2019). doi:10.1126/science.aax1030
 (Zenodo [10.5281/zenodo.3259369](https://doi.org/10.5281/zenodo.3259369), version FreeRecallSWRv1.0.0, CC-BY-4.0).
 **Raw recordings are not part of this release**: the release holds the authors' preprocessed hippocampal signals
@@ -98,3 +101,7 @@ Yitzhak Norman, Erin M. Yeagle, Simon Khuvis, Michal Harel, Ashesh D. Mehta, Raf
 ## At a glance
 
 - 15 participant(s) (16 implant sessions); 192 BrainVision iEEG recording(s) (3 channels, 500 Hz); task(s): counting, faces, places, rest, restbaseline, stimuli (conversion is signal-identical; details in Conversion above).
+
+## Exact source version
+
+Converted from Zenodo record 3259369, version FreeRecallSWRv1.0.0 (DOI 10.5281/zenodo.3259369, https://zenodo.org/records/3259369). The all-versions (concept) DOI 10.5281/zenodo.3259368 is listed here only as a pointer to the other releases; the data in this deposit come from version FreeRecallSWRv1.0.0.

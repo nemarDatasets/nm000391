@@ -2,7 +2,7 @@
   "Name": "Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
-  "Version": "1.0.5",
+  "Version": "1.0.6",
   "License": "CC-BY-4.0",
   "Authors": [
     "Yitzhak Norman",
@@ -26,15 +26,16 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.5281/zenodo.3259369",
-      "Version": "FreeRecallSWRv1.0.0"
+      "URL": "https://zenodo.org/records/3259369",
+      "DOI": "10.5281/zenodo.3259369"
     }
   ],
   "HowToAcknowledge": "Please cite Norman Y, Yeagle EM, Khuvis S, Harel M, Mehta AD, Malach R. Hippocampal sharp-wave ripples linked to visual episodic recollection in humans. Science 365(6454):eaax1030 (2019). doi:10.1126/science.aax1030, and the data/code release doi:10.5281/zenodo.3259369.",
   "ReferencesAndLinks": [
     "https://doi.org/10.1126/science.aax1030",
     "https://doi.org/10.5281/zenodo.3259369",
-    "https://www.science.org/doi/suppl/10.1126/science.aax1030/suppl_file/aax1030_norman_sm.pdf"
+    "https://www.science.org/doi/suppl/10.1126/science.aax1030/suppl_file/aax1030_norman_sm.pdf",
+    "https://doi.org/10.5281/zenodo.3259368"
   ],
   "Keywords": [
     "intracranial EEG",
