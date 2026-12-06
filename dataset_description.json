@@ -2,7 +2,7 @@
   "Name": "Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "License": "CC-BY-4.0",
   "Authors": [
     "Yitzhak Norman",
