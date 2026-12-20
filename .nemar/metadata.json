@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data",
-  "description": "A processed (derivative) intracranial EEG dataset from 15 epilepsy patients who viewed photographs of famous faces and places and then freely recalled them aloud. It contains preprocessed bipolar hippocampal signals (500 Hz), detected sharp-wave ripple times, recall-event tables and group-level results relating hippocampal ripples to visual cortex activity during episodic recollection. It repackages the authors' Zenodo release; the raw full intracranial recordings are not included.",
-  "methods_description": "Patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. Hippocampal sharp-wave ripples were detected in a CA1/subicular recording site in the 70-180 Hz band using EEGLAB-based MATLAB scripts. Signals were exported to BrainVision format at 500 Hz with events and channel tables.",
+  "description": "Processed intracranial EEG derivative dataset from 15 epilepsy patients with hippocampal depth electrodes who viewed photographs of famous faces and places and then freely recalled them aloud. It contains preprocessed bipolar hippocampal signals (500 Hz), detected sharp-wave ripple times, recall-event tables and group-level analyses (ripple-triggered averages, PSTH, multivariate pattern analysis). It repackages the data and code release accompanying Norman et al. 2019, with patient identifiers scrubbed.",
+  "methods_description": "Patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. Hippocampal sharp-wave ripples were detected in a CA1/subicular recording site in the 70-180 Hz band. Signals were preprocessed in EEGLAB (bipolar montage, 500 Hz) and exported to BrainVision format. Ripple rate, ripple-triggered cortical activity and multivariate patterns in visual cortex were related to viewing and recall.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -80,7 +80,7 @@
   ],
   "funding_references": [
     {
-      "funder_name": "U.S.-Israel Binational Science Foundation",
+      "funder_name": "U.S.-Israel Binational Foundation",
       "award_number": "2017015"
     },
     {
@@ -109,5 +109,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e286d0cc3fdff98fe75a0127ea24e8ee9b5c979450fdc4a632f426bd20adf681"
+  "source_hash": "4a862f3b09bc325ea7570524f36bff30ce612eced92dfd0e51e1fd5733e9b927"
 }
