@@ -27,7 +27,8 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/3259369",
-      "DOI": "10.5281/zenodo.3259369"
+      "DOI": "10.5281/zenodo.3259369",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite Norman Y, Yeagle EM, Khuvis S, Harel M, Mehta AD, Malach R. Hippocampal sharp-wave ripples linked to visual episodic recollection in humans. Science 365(6454):eaax1030 (2019). doi:10.1126/science.aax1030, and the data/code release doi:10.5281/zenodo.3259369.",
