@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """FINISHER 014/043: text files of the IEEG043 derivative tree (dataset_description, README, .bidsignore, CHANGES, code/)."""
 import os, json, shutil, glob, collections, re
-ROOT = '/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005'
-W = f'{ROOT}/work/IEEG043'; T = f'{W}/bids'; FIN = f'{W}/finisher'
+ROOT = '<PATH_TO_DATA>'
+W = f'{ROOT}<PATH_TO_DATA>'; T = f'{W}/bids'; FIN = f'{W}/finisher'
 H = f'{ROOT}/harness'
 bs = json.load(open(f'{FIN}/build_summary.json')); sr = json.load(open(f'{FIN}/scrub_report.json'))
 paper = ('Norman Y, Yeagle EM, Khuvis S, Harel M, Mehta AD, Malach R. Hippocampal sharp-wave ripples linked to visual episodic '
@@ -11,7 +11,7 @@ funding = 'Supported by U.S.-Israel Binational Foundation grant 2017015 (R.M. an
 ETHICS = os.environ.get('ETHICS_TEXT', '').strip()
 ETHICS_CITE = os.environ.get('ETHICS_CITE', '').strip()
 dd = {
-    'Name': 'Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data and analysis results',
+    'Name': 'Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data',
     'BIDSVersion': '1.10.0', 'DatasetType': 'derivative', 'License': 'CC-BY-4.0',
     'Authors': ['Yitzhak Norman', 'Erin M. Yeagle', 'Simon Khuvis', 'Michal Harel', 'Ashesh D. Mehta', 'Rafael Malach'],
     'GeneratedBy': [

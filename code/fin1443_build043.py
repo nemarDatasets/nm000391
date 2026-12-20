@@ -13,8 +13,8 @@ import numpy as np, scipy.io
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fin1443_matv5scrub import scrub
 
-ROOT = '/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005'
-W = f'{ROOT}/work/IEEG043'
+ROOT = '<PATH_TO_DATA>'
+W = f'{ROOT}<PATH_TO_DATA>'
 ZIP = f'{W}/sourcedata/zenodo-3259369/Norman_et_al_2019_data_and_code_zenodo.zip'
 FIN = f'{W}/finisher'; os.makedirs(FIN, exist_ok=True)
 T = f'{W}/bids'

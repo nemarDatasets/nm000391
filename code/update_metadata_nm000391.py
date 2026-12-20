@@ -6,7 +6,7 @@ Applies on top of Julien Gadonneix's PR #1 (band-pass filters; review item 1).
           (lines 4-6: "(1) hippocampal (CA1/subiculum) ripple band (70-180 Hz) ... (3) hippocampal IED band (25-60 Hz)") it is the
           hippocampal signal in the 25-60 Hz band used to detect interictal discharges. Typed MISC (like CREF), so that
           SEEGChannelCount counts the one hippocampal derivation; ieeg.json channel counts updated.
-Usage: python code/jfb1030_fix_nm000391.py <nm000391 root>
+Usage: python code/update_metadata_nm000391.py <nm000391 root>
 """
 import glob, json, os, re, sys
 

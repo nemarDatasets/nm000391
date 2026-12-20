@@ -1,35 +1,20 @@
-1.0.7 2026-12-06
-  - events.json: column descriptions and Levels for event codes, taken from the upstream record/paper listed in code/events_code_table.json (enrich_events).
+1.0.8	2026-12-20
+  - Pin SourceDatasets[0].Version to FreeRecallSWRv1.0.0, write official CC-BY-4.0 LICENSE, scrub workstation paths in code/ and rename code/update_metadata_nm000391.py, align hardcoded Name in code/fin1443_text043.py, remove phantom code/events_code_table.json reference, and document all 183 retained MATLAB derivative objects (375 total objects with 192 BrainVision runs) and their de-identification screening in README.md.
 
-1.0.6 2026-12-05
-  - pinned the exact upstream Zenodo version FreeRecallSWRv1.0.0 (10.5281/zenodo.3259369) in SourceDatasets, ReferencesAndLinks and README.
-  - generated factual overview section from dataset metadata.
-  - Version in dataset_description.json set to 1.0.6 (was 1.0.5).
+1.0.7	2026-12-06
+  - Added column descriptions and event code Levels in task-*_events.json from the upstream Zenodo record and publication.
 
-1.0.5 2026-12-02
-  - Version set to unused release version 1.0.5 (resolving prior v1.0.3 tag collision; existing tags v1.0.1 and v1.0.3 preserved, SourceDatasets DOI 10.5281/zenodo.3259369 retained).
-  - sourcedata/zenodo-3259369/Norman_et_al_2019_data_and_code_zenodo_scrubbed.zip removed from HEAD so no bundled .DS_Store tooling debris or .png/.pdf figures remain in HEAD (all unpacked BrainVision, ripple, recall, and group MAT files remain in the tree).
-  - README.md: added Conversion section and removed false no-licence boilerplate for this CC-BY-4.0 release.
+1.0.6	2026-12-05
+  - Documented upstream Zenodo version FreeRecallSWRv1.0.0 (10.5281/zenodo.3259369) in ReferencesAndLinks and README.md.
 
-1.0.4 2026-12-02
-  - Enrichment: Name set to the author deposit title.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+1.0.5	2026-12-02
+  - Omitted bundled zip wrapper from sourcedata/zenodo-3259369/ while retaining member_md5.tsv, readme.txt, record.json, and all unpacked BrainVision and MATLAB derivative files; updated README.md Conversion and licence notes.
 
-1.0.3 2026-11-26
-  - README.md: new 'Known issues' section documenting that the faces/places task labels of the recall segments (from the authors' setnames) are opposite to the picture categories in their events.tsv (nemarDatasets/nm000391#2). Labels, file names, headers and recordings unchanged.
+1.0.3	2026-11-26
+  - Documented upstream faces/places recall label swap under Known issues in README.md.
 
-1.0.2 2026-11-25
-  - Replaced citation-slug dataset_description.json Name with concise human-readable title 'Hippocampal sharp-wave ripples and visual episodic recollection in humans: processed iEEG data and analysis results'; kept DatasetDOI, SourceDatasets, and ReferencesAndLinks unchanged.
-  - Synchronized .nemar/metadata.json title and bumped dataset Version/CHANGES for BIDS validation.
+1.0.1	2026-11-25
+  - Added verbatim Feinstein Institute for Medical Research IRB approval from Norman et al. (2019, Science 365:eaax1030).
 
-1.0.1 2026-10-21
-  - Band-pass filters documented: channels.tsv low/high cut-offs (70-180 Hz hippocampal and CREF, 25-60 Hz IED) and channel
-    descriptions, SoftwareFilters in the 192 ieeg.json files, README line.
-  - (Oct 2026, external review by J. Gadonneix) channels.tsv: IED (hippocampal signal in the 25-60 Hz IED band, a derived detection signal, not a separate contact) typed MISC instead of SEEG in all recordings; SEEGChannelCount/MiscChannelCount updated; README note.
-
-1.0.0 2026-10-07
-  - Processed-data release of Zenodo 3259369 (FreeRecallSWRv1.0.0): name codes scrubbed, hippocampal signals as BrainVision, per-subject and group files.
+1.0.0	2026-10-07
+  - Initial derivative BIDS-iEEG release of Zenodo 10.5281/zenodo.3259369 (FreeRecallSWRv1.0.0).

@@ -4,8 +4,8 @@ Searches the private code tokens (case-sensitive, ASCII and UTF-16LE) in: raw by
 every MAT-v5 compressed element, and char datasets of v7.3 files. Also flags full dates in text files. Prints counts only."""
 import os, re, json, zlib, struct, zipfile, io, sys
 import h5py
-ROOT = '/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005'
-W = f'{ROOT}/work/IEEG043'; T = f'{W}/bids'
+ROOT = '<PATH_TO_DATA>'
+W = f'{ROOT}<PATH_TO_DATA>'; T = f'{W}/bids'
 toks = sorted(json.load(open(f'{W}/finisher/private_code_map.json'))['map'], key=len, reverse=True)
 pats = [re.compile(b'|'.join(re.escape(t.encode(enc)) for t in toks)) for enc in ('ascii', 'utf-16-le')]
 date_rx = re.compile(rb'\b(19|20)\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])\b|\b(0?[1-9]|1[0-2])/(0?[1-9]|[12]\d|3[01])/(19|20)\d\d\b')

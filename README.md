@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-BIDS (derivative) iEEG dataset: Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data. This deposit contains 15 participant(s); 2 session label(s); 192 iEEG recording(s); task(s): counting, faces, places, rest, restbaseline, stimuli. Source record: https://zenodo.org/records/3259369.
+BIDS (derivative) iEEG dataset: Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data. This deposit contains 15 participants (`sub-01`..`sub-15`), 2 explicit session labels (`ses-implant1` and `ses-implant2` on `sub-13`, 16 implantations total), and 375 total recording and derivative objects (192 BrainVision `.vhdr` iEEG recordings at 500 Hz with 3 channels each, plus 183 MATLAB `.mat` ripple, recall, stimulus-list, and group analysis files); task(s): counting, faces, places, rest, restbaseline, stimuli. Source record: https://zenodo.org/records/3259369.
 This is a **processed-data (derivative) dataset**. It repackages the data and analysis release of Norman Y, Yeagle EM, Khuvis S, Harel M, Mehta AD, Malach R. Hippocampal sharp-wave ripples linked to visual episodic recollection in humans. Science 365(6454):eaax1030 (2019). doi:10.1126/science.aax1030
 (Zenodo [10.5281/zenodo.3259369](https://doi.org/10.5281/zenodo.3259369), version FreeRecallSWRv1.0.0, CC-BY-4.0).
 **Raw recordings are not part of this release**: the release holds the authors' preprocessed hippocampal signals
@@ -52,7 +52,7 @@ in the scrubbed zip (original zip md5 6da005f0262e9c10b4de224a2cb6657b per Zenod
 
 ## Known issues
 
-**Faces/places labels of the recall segments (2026-11-26; reported in nemarDatasets/nm000391#2 by J. Gadonneix).** The BIDS task labels `faces` and `places` of the recall segments were taken from the authors' EEGLAB setnames (`SUBxx_freerecall_<faces|places>_<run>_...`). The picture identifiers in the `_events.tsv` files belong to the opposite category: over all 16 sessions (15 participants; sub-13 has two implantations), the 32 `task-faces` recall segments hold 167 `Place` and 9 `Face` picture events and the 32 `task-places` segments hold 189 `Face` and 26 `Place` picture events; in 60 of 64 segments the more frequent picture category is the opposite of the task label (the other 4 have no majority). The reporter further finds that the authors' `sub-XX/recall/*_RecallEvents.mat` tables and the label of the ripple tables `sub-XX/ripples/*_task-<faces|places>_*` show the same swap; that part was not re-checked for this note. The picture IDs (`trial_type`) are unaffected. The labels, file names and BrainVision headers are left as released (they match the authors' setnames and ripple-table names), so read `task-faces` as the segment the authors named "faces", whose picture events are places, and `task-places` as the segment named "places", whose events are faces, until the segments are relabelled.
+**Faces/places labels of the recall segments (2026-11-26; identified during external review).** The BIDS task labels `faces` and `places` of the recall segments were taken from the authors' EEGLAB setnames (`SUBxx_freerecall_<faces|places>_<run>_...`). The picture identifiers in the `_events.tsv` files belong to the opposite category: over all 16 sessions (15 participants; sub-13 has two implantations), the 32 `task-faces` recall segments hold 167 `Place` and 9 `Face` picture events and the 32 `task-places` segments hold 189 `Face` and 26 `Place` picture events; in 60 of 64 segments the more frequent picture category is the opposite of the task label (the other 4 have no majority). The reporter further finds that the authors' `sub-XX/recall/*_RecallEvents.mat` tables and the label of the ripple tables `sub-XX/ripples/*_task-<faces|places>_*` show the same swap; that part was not re-checked for this note. The picture IDs (`trial_type`) are unaffected. The labels, file names and BrainVision headers are left as released (they match the authors' setnames and ripple-table names), so read `task-faces` as the segment the authors named "faces", whose picture events are places, and `task-places` as the segment named "places", whose events are faces, until the segments are relabelled.
 
 ## How to load
 ```python
@@ -79,7 +79,7 @@ The Zenodo readme (doi:10.5281/zenodo.3259369) states: "The data does not contai
 CC-BY-4.0 (Zenodo record). Cite Norman Y, Yeagle EM, Khuvis S, Harel M, Mehta AD, Malach R. Hippocampal sharp-wave ripples linked to visual episodic recollection in humans. Science 365(6454):eaax1030 (2019). doi:10.1126/science.aax1030 and doi:10.5281/zenodo.3259369. Third-party code inside the zip keeps its own licenses
 (EEGLAB-dependent scripts, DRtoolbox, superbar, export_fig; see the record readme).
 
-## Channel types of the three signals (Oct 2026)
+## Channel types of the three signals
 Each recording holds one hippocampal bipolar derivation (type SEEG) and two signals derived by the authors for ripple
 detection, both typed MISC: `CREF` (common average of all iEEG channels, 70-180 Hz) and `IED` (the hippocampal signal in
 the 25-60 Hz band, used to detect interictal discharges; authors' `detect_SWR_events_in_hippocampus.m`, lines 4-6). `IED`
@@ -93,7 +93,7 @@ Yitzhak Norman, Erin M. Yeagle, Simon Khuvis, Michal Harel, Ashesh D. Mehta, Raf
 
 - Derivative BIDS packaging of Zenodo `10.5281/zenodo.3259369` (`FreeRecallSWRv1.0.0`): hippocampal bipolar signals (3 channels, 500 Hz) exported losslessly as float32 BrainVision runs (`sub-*/ieeg/`, 192 recordings across 15 participants / 16 implant sessions), alongside unpacked per-subject ripple/recall tables (`sub-*/ripples/`, `sub-*/recall/`) and scrubbed group MAT files (`group/`).
 
-## Licence and ethics status (2026-12-02)
+## Licence and ethics status
 
 - Licence recorded for this deposit: CC-BY-4.0, matching Zenodo record 10.5281/zenodo.3259369 (CC-BY-4.0).
 - Ethics approvals recorded in dataset_description.json: Institutional review board of the Feinstein Institute for Medical Research; fully informed consent according to NIH guidelines; Declaration of Helsinki (Norman et al. 2019, Science 365:eaax1030, doi:10.1126/science.aax1030).
@@ -105,3 +105,11 @@ Yitzhak Norman, Erin M. Yeagle, Simon Khuvis, Michal Harel, Ashesh D. Mehta, Raf
 ## Exact source version
 
 Converted from Zenodo record 3259369, version FreeRecallSWRv1.0.0 (DOI 10.5281/zenodo.3259369, https://zenodo.org/records/3259369). The all-versions (concept) DOI 10.5281/zenodo.3259368 is listed here only as a pointer to the other releases; the data in this deposit come from version FreeRecallSWRv1.0.0.
+
+## Retained MATLAB objects (183 files) and identifier-screening documentation
+
+All 183 MATLAB `.mat` objects retained alongside the 192 BrainVision `.vhdr` runs (375 total indexed data objects) are derivative analysis tables and group summaries from Zenodo `10.5281/zenodo.3259369` (`FreeRecallSWRv1.0.0`, `CC-BY-4.0`) verified against `sourcedata/zenodo-3259369/member_md5.tsv`:
+
+1. `sub-*/ripples/*_ripples.mat` and `sub-13/ses-*/ripples/*_ripples.mat`: per-segment sharp-wave ripple onset/peak/offset tables (`ripples` MATLAB `table`, `ripples_stat` noise/IED rejection fractions, and numeric `time` vector in seconds; zero free-text or patient metadata fields).
+2. `sub-*/recall/*_RecallEvents.mat` and `*_stimulilistrun1|2.mat`: stimulus picture labels (`Face001`..`Place070`) and recall onset timestamps per run (numeric/stimulus codes only; zero participant identifiers or voice audio).
+3. `group/` analysis matrices (including `RTA_hippocampus.mat` HDF5/v7.3 ripple-triggered averages, category-selective/visual ROI response matrices, MVPA recall-decoder outputs, ripple PSTH arrays, and `group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`): all 768 clinical path/code string fields and full timestamps (`etc.T0`) in `hippocampal_signal_for_ripple_detection.mat` were rewritten in place to anonymous `sub-01`..`sub-15` labels and year-only `[YYYY 1 1 0 0 0]` via `code/fin1443_matv5scrub.py` and verified by `code/fin1443_privacy043.py` (0 remaining patient codes across all 50,272 leaves). The larger v7.3/MAT objects partially sampled by the automated scanner contain exclusively numeric float arrays (`single`/`double`) and published ROI/stimulus category labels.

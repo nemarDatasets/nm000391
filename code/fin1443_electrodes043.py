@@ -4,8 +4,8 @@
 plus root-level task-<task>_events.json describing the events columns."""
 import os, re, json, glob, collections
 import numpy as np, scipy.io
-ROOT = '/voyager/ceph/groups/sdp190/bpinto/ieeg-nemar-20261005'
-T = f'{ROOT}/work/IEEG043/bids'
+ROOT = '<PATH_TO_DATA>'
+T = f'{ROOT}<PATH_TO_DATA>'
 d = scipy.io.loadmat(f'{T}/group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat', squeeze_me=True, struct_as_record=False)
 def pref(sub):
     m = re.fullmatch(r'SUB(\d+)(b?)', sub); num = m.group(1)
