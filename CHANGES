@@ -1,3 +1,6 @@
+1.0.9	2026-12-20
+  - Align dataset_description.json Name, README.md H1, and code/fin1443_text043.py verbatim with upstream Zenodo 10.5281/zenodo.3259369 title.
+
 1.0.8	2026-12-20
   - Pin SourceDatasets[0].Version to FreeRecallSWRv1.0.0, write official CC-BY-4.0 LICENSE, scrub workstation paths in code/ and rename code/update_metadata_nm000391.py, align hardcoded Name in code/fin1443_text043.py, remove phantom code/events_code_table.json reference, and document all 183 retained MATLAB derivative objects (375 total objects with 192 BrainVision runs) and their de-identification screening in README.md.
 

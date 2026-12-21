@@ -1,8 +1,8 @@
-# Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data
+# Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019)
 
 ## What this dataset is
 
-BIDS (derivative) iEEG dataset: Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data. This deposit contains 15 participants (`sub-01`..`sub-15`), 2 explicit session labels (`ses-implant1` and `ses-implant2` on `sub-13`, 16 implantations total), and 375 total recording and derivative objects (192 BrainVision `.vhdr` iEEG recordings at 500 Hz with 3 channels each, plus 183 MATLAB `.mat` ripple, recall, stimulus-list, and group analysis files); task(s): counting, faces, places, rest, restbaseline, stimuli. Source record: https://zenodo.org/records/3259369.
+BIDS (derivative) iEEG dataset: Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019). This deposit contains 15 participants (`sub-01`..`sub-15`), 2 explicit session labels (`ses-implant1` and `ses-implant2` on `sub-13`, 16 implantations total), and 375 total recording and derivative objects (192 BrainVision `.vhdr` iEEG recordings at 500 Hz with 3 channels each, plus 183 MATLAB `.mat` ripple, recall, stimulus-list, and group analysis files); task(s): counting, faces, places, rest, restbaseline, stimuli. Source record: https://zenodo.org/records/3259369.
 This is a **processed-data (derivative) dataset**. It repackages the data and analysis release of Norman Y, Yeagle EM, Khuvis S, Harel M, Mehta AD, Malach R. Hippocampal sharp-wave ripples linked to visual episodic recollection in humans. Science 365(6454):eaax1030 (2019). doi:10.1126/science.aax1030
 (Zenodo [10.5281/zenodo.3259369](https://doi.org/10.5281/zenodo.3259369), version FreeRecallSWRv1.0.0, CC-BY-4.0).
 **Raw recordings are not part of this release**: the release holds the authors' preprocessed hippocampal signals
@@ -87,7 +87,7 @@ was typed SEEG before; it is not a separate contact, so `SEEGChannelCount` is no
 
 ## Citation and contact
 
-Yitzhak Norman, Erin M. Yeagle, Simon Khuvis, Michal Harel, Ashesh D. Mehta, Rafael Malach. "Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data". https://doi.org/10.5281/zenodo.3259369. This deposit is a signal-identical BIDS conversion of that release.
+Yitzhak Norman, Erin M. Yeagle, Simon Khuvis, Michal Harel, Ashesh D. Mehta, Rafael Malach. "Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019)". https://doi.org/10.5281/zenodo.3259369. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Conversion
 

@@ -11,7 +11,7 @@ funding = 'Supported by U.S.-Israel Binational Foundation grant 2017015 (R.M. an
 ETHICS = os.environ.get('ETHICS_TEXT', '').strip()
 ETHICS_CITE = os.environ.get('ETHICS_CITE', '').strip()
 dd = {
-    'Name': 'Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data',
+    'Name': 'Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019)',
     'BIDSVersion': '1.10.0', 'DatasetType': 'derivative', 'License': 'CC-BY-4.0',
     'Authors': ['Yitzhak Norman', 'Erin M. Yeagle', 'Simon Khuvis', 'Michal Harel', 'Ashesh D. Mehta', 'Rafael Malach'],
     'GeneratedBy': [
@@ -43,7 +43,7 @@ ethics_md = (f'Verbatim from {ETHICS_CITE}:\n> {ETHICS}\n' if ETHICS else
              'paywall; it could not be read from an open copy (no PMC/bioRxiv version; the open Supplementary Materials contain '
              'figures and Table S1 only). It will be added here verbatim before publication is requested. The Zenodo readme states: '
              '"The data does not contain identifying details about the patients, nor voice recordings."\n')
-readme = f"""# Hippocampal sharp-wave ripples and visual episodic recollection in humans (Norman et al. 2019): processed iEEG data
+readme = f"""# Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019)
 
 This is a **processed-data (derivative) dataset**. It repackages the data and analysis release of {paper}
 (Zenodo [10.5281/zenodo.3259369](https://doi.org/10.5281/zenodo.3259369), version FreeRecallSWRv1.0.0, CC-BY-4.0).
