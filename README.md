@@ -43,7 +43,7 @@ viewing and recall. Patient 13 had two implantations; the experiment was run twi
 ## Scrubbing (why the original zip is not redistributed)
 The original zip is **not redistributed** here because one member, `Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`,
 carries patient name codes (initials-style codes in the authors' clinical file paths, in the EEGLAB fields `comments`,
-`chaninfo.filename` and `history`) and the recording start date (`etc.T0`). In the zip under `sourcedata/` that member was rewritten:
+`chaninfo.filename` and `history`) and the recording start date (`etc.T0`). In this copy that member was rewritten (`group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`):
 each name code was replaced by the subject label (`sub-XX`; `sub-13b` = second implantation of patient 13) and `etc.T0` was reduced to the
 year (`[YYYY 1 1 0 0 0]`); 768 string/date fields changed. Everything else in that file is unchanged: a comparison of all
 50,272 values found 0 differences besides the scrubbed fields, and no code remains (case-insensitive check).
@@ -60,7 +60,7 @@ import mne
 raw = mne.io.read_raw_brainvision("sub-01/ieeg/sub-01_task-faces_run-1_desc-hippocampus_ieeg.vhdr", preload=True)
 ```
 MATLAB: `load('group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat')` gives the ALLEEG structures used by the
-authors' scripts (unzip the code from `sourcedata/` and set the paths in `startup_script.m`).
+authors' scripts (the scripts are not in this copy; get them from the Zenodo record and set the paths in `startup_script.m`).
 
 ## Ethics
 
@@ -96,7 +96,7 @@ Yitzhak Norman, Erin M. Yeagle, Simon Khuvis, Michal Harel, Ashesh D. Mehta, Raf
 ## Licence and ethics status
 
 - Licence recorded for this deposit: CC-BY-4.0, matching Zenodo record 10.5281/zenodo.3259369 (CC-BY-4.0).
-- Ethics approvals recorded in dataset_description.json: Institutional review board of the Feinstein Institute for Medical Research; fully informed consent according to NIH guidelines; Declaration of Helsinki (Norman et al. 2019, Science 365:eaax1030, doi:10.1126/science.aax1030).
+- Ethics approvals recorded in dataset_description.json: the sentence quoted under Ethics above (Norman et al. 2019, doi:10.1126/science.aax1030).
 
 ## At a glance
 
@@ -111,5 +111,5 @@ Converted from Zenodo record 3259369, version FreeRecallSWRv1.0.0 (DOI 10.5281/z
 All 183 MATLAB `.mat` objects retained alongside the 192 BrainVision `.vhdr` runs (375 total indexed data objects) are derivative analysis tables and group summaries from Zenodo `10.5281/zenodo.3259369` (`FreeRecallSWRv1.0.0`, `CC-BY-4.0`) verified against `sourcedata/zenodo-3259369/member_md5.tsv`:
 
 1. `sub-*/ripples/*_ripples.mat` and `sub-13/ses-*/ripples/*_ripples.mat`: per-segment sharp-wave ripple onset/peak/offset tables (`ripples` MATLAB `table`, `ripples_stat` noise/IED rejection fractions, and numeric `time` vector in seconds; zero free-text or patient metadata fields).
-2. `sub-*/recall/*_RecallEvents.mat` and `*_stimulilistrun1|2.mat`: stimulus picture labels (`Face001`..`Place070`) and recall onset timestamps per run (numeric/stimulus codes only; zero participant identifiers or voice audio).
+2. `sub-*/recall/*_RecallEvents.mat` and `*_stimulilistrun1|2.mat`: the names of the famous faces and places that were recalled (free text, for example "Aladin"), stimulus picture labels (such as `Face040`), and recall onset and offset times per run; no voice audio.
 3. `group/` analysis matrices (including `RTA_hippocampus.mat` HDF5/v7.3 ripple-triggered averages, category-selective/visual ROI response matrices, MVPA recall-decoder outputs, ripple PSTH arrays, and `group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`): all 768 clinical path/code string fields and full timestamps (`etc.T0`) in `hippocampal_signal_for_ripple_detection.mat` were rewritten in place to anonymous `sub-01`..`sub-15` labels and year-only `[YYYY 1 1 0 0 0]` via `code/fin1443_matv5scrub.py` and verified by `code/fin1443_privacy043.py` (0 remaining patient codes across all 50,272 leaves). The larger v7.3/MAT objects partially sampled by the automated scanner contain exclusively numeric float arrays (`single`/`double`) and published ROI/stimulus category labels.

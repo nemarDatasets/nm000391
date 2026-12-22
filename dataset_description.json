@@ -2,7 +2,7 @@
   "Name": "Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
-  "Version": "1.0.9",
+  "Version": "1.0.10",
   "License": "CC-BY-4.0",
   "Authors": [
     "Yitzhak Norman",
@@ -51,6 +51,6 @@
     "Supported by U.S.-Israel Binational Foundation grant 2017015 (R.M. and A.D.M.) and a CIFAR Tanenbaum Fellowship (R.M.)."
   ],
   "EthicsApprovals": [
-    "Institutional review board of the Feinstein Institute for Medical Research; fully informed consent according to NIH guidelines; Declaration of Helsinki. Quoted from Norman et al. 2019, Science 365:eaax1030, doi:10.1126/science.aax1030, Materials and Methods: \"The study was conducted according to the latest version of the Declaration of Helsinki, and all participants provided a fully informed consent according to NIH guidelines, as monitored by the institutional review board at the Feinstein Institute for Medical Research.\""
+    "The study was conducted according to the latest version of the Declaration of Helsinki, and all participants provided a fully informed consent according to NIH guidelines, as monitored by the institutional review board at the Feinstein Institute for Medical Research."
   ]
 }
