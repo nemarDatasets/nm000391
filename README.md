@@ -1,5 +1,7 @@
 # Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## What this dataset is
 
 BIDS (derivative) iEEG dataset: Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019). This deposit contains 15 participants (`sub-01`..`sub-15`), 2 explicit session labels (`ses-implant1` and `ses-implant2` on `sub-13`, 16 implantations total), and 375 total recording and derivative objects (192 BrainVision `.vhdr` iEEG recordings at 500 Hz with 3 channels each, plus 183 MATLAB `.mat` ripple, recall, stimulus-list, and group analysis files); task(s): counting, faces, places, rest, restbaseline, stimuli. Source record: https://zenodo.org/records/3259369.
