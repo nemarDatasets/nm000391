@@ -1,16 +1,16 @@
-participant_id	paper_subject_id	age	sex	language	n_implants	n_analyzed_recording_sites	n_visually_responsive_sites	n_face_selective_sites	n_place_selective_sites
-sub-01	SUB01	28	M	English	1	68	14	6	0
-sub-02	SUB02	50	M	Spanish	1	55	15	0	0
-sub-03	SUB03	38	M	English	1	51	10	1	3
-sub-04	SUB04	44	F	English	1	77	10	1	0
-sub-05	SUB05	29	F	English	1	57	20	3	0
-sub-06	SUB06	22	F	English	1	118	7	0	0
-sub-07	SUB07	34	F	English	1	68	19	2	2
-sub-08	SUB08	30	F	Spanish	1	95	15	3	3
-sub-09	SUB09	29	F	English	1	123	27	1	6
-sub-10	SUB10	32	F	English	1	104	7	2	1
-sub-11	SUB11	41	M	Spanish	1	37	2	0	0
-sub-12	SUB12	55	F	English	1	122	6	1	1
-sub-13	SUB13;SUB13b	27	F	English	2	154	40	11	3
-sub-14	SUB14	33	F	English	1	93	11	2	0
-sub-15	SUB15	57	M	English	1	86	14	5	1
+participant_id	age	sex	language	n_implants	n_analyzed_recording_sites	n_visually_responsive_sites	n_face_selective_sites	n_place_selective_sites
+sub-01	28	M	English	1	68	14	6	0
+sub-02	50	M	Spanish	1	55	15	0	0
+sub-03	38	M	English	1	51	10	1	3
+sub-04	44	F	English	1	77	10	1	0
+sub-05	29	F	English	1	57	20	3	0
+sub-06	22	F	English	1	118	7	0	0
+sub-07	34	F	English	1	68	19	2	2
+sub-08	30	F	Spanish	1	95	15	3	3
+sub-09	29	F	English	1	123	27	1	6
+sub-10	32	F	English	1	104	7	2	1
+sub-11	41	M	Spanish	1	37	2	0	0
+sub-12	55	F	English	1	122	6	1	1
+sub-13	27	F	English	2	154	40	11	3
+sub-14	33	F	English	1	93	11	2	0
+sub-15	57	M	English	1	86	14	5	1

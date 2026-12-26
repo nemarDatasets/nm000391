@@ -1,6 +1,6 @@
 {
-  "paper_subject_id": {
-    "Description": "Subject folder name in the authors' release (SUB13b = second implantation of patient 13, here ses-implant2)."
+  "participant_id": {
+    "Description": "Participant label, sub-01 to sub-15; one label per person."
   },
   "age": {
     "Description": "Age in years (Table S1, Norman et al. 2019 Supplementary Materials).",

@@ -66,7 +66,7 @@ viewing and recall. Patient 13 had two implantations; the experiment was run twi
   `_electrodes.tsv`/`_coordsystem.json`: coordinates of the contacts forming the bipolar channels, copied from the authors'
   EEGLAB channel-location content (coordinate space and units not stated in the release, so `Other` / `n/a`).
   Units: the release does not state them; EEGLAB data are conventionally microvolts.
-- Patient 13: `sub-13/ses-implant1` (authors' SUB13) and `sub-13/ses-implant2` (authors' SUB13b).
+- Patient 13: `sub-13/ses-implant1` (first implantation) and `sub-13/ses-implant2` (second implantation).
 - `sub-XX/ripples/*_ripples.mat`: the authors' ripple-time tables per segment and run (MATLAB `table` objects, byte-identical;
   open in MATLAB R2018b or later) with ripple statistics (`ripples_stat`: fractions rejected as noise and as interictal discharges) and the time axis.
 - `sub-XX/recall/*_RecallEvents.mat`, `*_stimulilistrun1.mat`, `*_stimulilistrun2.mat`: the authors' recall-event tables

@@ -1,6 +1,6 @@
 # Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019)
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25.
 
 ## What this dataset is
 
@@ -29,17 +29,17 @@ viewing and recall. Patient 13 had two implantations; the experiment was run twi
   Filters: the signals are band-passed, not broadband. The hippocampal channel and `CREF` (common average of all iEEG
   channels) carry the 70-180 Hz ripple band, `IED` the 25-60 Hz band used to detect interictal discharges (authors'
   `detect_SWR_events_in_hippocampus.m`; measured over all 192 recordings: at least 98% and 97% of the power in-band).
-- Patient 13: `sub-13/ses-implant1` (authors' SUB13) and `sub-13/ses-implant2` (authors' SUB13b).
+- Patient 13: `sub-13/ses-implant1` (first implantation) and `sub-13/ses-implant2` (second implantation).
 - `sub-XX/ripples/*_ripples.mat`: the authors' ripple-time tables per segment and run (MATLAB `table` objects, byte-identical;
   open in MATLAB R2018b or later) with ripple statistics (`ripples_stat`: fractions rejected as noise and as interictal discharges) and the time axis.
 - `sub-XX/recall/*_RecallEvents.mat`, `*_stimulilistrun1.mat`, `*_stimulilistrun2.mat`: the authors' recall-event tables
   (struct `RecallEvents.run1|run2.faces|places`, cell arrays with 4 columns per recall event) and stimulus lists, byte-identical.
-- `group/`: group-level data of each analysis folder, byte-identical (`group/file_map.tsv` maps every file to its zip member and md5):
+- `group/`: group-level data of each analysis folder, byte-identical (`group/file_map.tsv` gives the md5 of every MATLAB file and of the recall/search durations table):
   ripple-triggered averages in hippocampus (`RTA_hippocampus.mat`, MATLAB v7.3), in category-selective and all visual channels,
   multivariate patterns of all visual channels (MVPA / recall decoder), ripple PSTH data, recall and memory-search periods,
-  channels by ROI, colour maps, and the per-patient recall/search durations table. `group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`
+  and the per-patient recall/search durations table (CSV). `group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`
   is the scrubbed version (see below), loadable as before in MATLAB/EEGLAB.
-- `code/`: the repackaging and scrubbing scripts.
+- `code/`: the repackaging and scrubbing scripts, kept as a record of the original build. They refer to `sourcedata/` files that are not in this copy.
 
 ## Scrubbing (why the original zip is not redistributed)
 The original zip is **not redistributed** here because one member, `Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`,
@@ -48,8 +48,8 @@ carries patient name codes (initials-style codes in the authors' clinical file p
 each name code was replaced by the subject label (`sub-XX`; `sub-13b` = second implantation of patient 13) and `etc.T0` was reduced to the
 year (`[YYYY 1 1 0 0 0]`); 768 string/date fields changed. Everything else in that file is unchanged: a comparison of all
 50,272 values found 0 differences besides the scrubbed fields, and no code remains (case-insensitive check).
-All other 636 members are byte-identical to the original release: `member_md5.tsv` gives the md5 of every member in the original zip and
-in the scrubbed zip (original zip md5 6da005f0262e9c10b4de224a2cb6657b per Zenodo).
+The other 182 MATLAB files are byte-identical to the files in the original release; `group/file_map.tsv` gives the md5 of each
+(original zip md5 6da005f0262e9c10b4de224a2cb6657b per Zenodo).
 
 ## Known issues
 
@@ -107,9 +107,12 @@ Yitzhak Norman, Erin M. Yeagle, Simon Khuvis, Michal Harel, Ashesh D. Mehta, Raf
 
 Converted from Zenodo record 3259369, version FreeRecallSWRv1.0.0 (DOI 10.5281/zenodo.3259369, https://zenodo.org/records/3259369). The all-versions (concept) DOI 10.5281/zenodo.3259368 is listed here only as a pointer to the other releases; the data in this deposit come from version FreeRecallSWRv1.0.0.
 
-## Retained MATLAB objects (183 files) and identifier-screening documentation
+## Retained MATLAB files (183) and identifier screening
 
+All 183 MATLAB files at the current revision were read in full on 2026-12-26 (181 in MATLAB v5 format, 2 in v7.3 format). For the v5 files every compressed element was decompressed; for the v7.3 files every HDF5 text dataset was read. The check covered every text value (2,781 distinct values) and found no patient name code, no e-mail address and no calendar date.
 
-1. `sub-*/ripples/*_ripples.mat` and `sub-13/ses-*/ripples/*_ripples.mat`: per-segment sharp-wave ripple onset/peak/offset tables (`ripples` MATLAB `table`, `ripples_stat` noise/IED rejection fractions, and numeric `time` vector in seconds; zero free-text or patient metadata fields).
-2. `sub-*/recall/*_RecallEvents.mat` and `*_stimulilistrun1|2.mat`: the names of the famous faces and places that were recalled (free text, for example "Aladin"), stimulus picture labels (such as `Face040`), and recall onset and offset times per run; no voice audio.
-3. `group/` analysis matrices (including `RTA_hippocampus.mat` HDF5/v7.3 ripple-triggered averages, category-selective/visual ROI response matrices, MVPA recall-decoder outputs, ripple PSTH arrays, and `group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`): all 768 clinical path/code string fields and full timestamps (`etc.T0`) in `hippocampal_signal_for_ripple_detection.mat` were rewritten in place to anonymous `sub-01`..`sub-15` labels and year-only `[YYYY 1 1 0 0 0]` via `code/fin1443_matv5scrub.py` and verified by `code/fin1443_privacy043.py` (0 remaining patient codes across all 50,272 leaves). The larger v7.3/MAT objects partially sampled by the automated scanner contain exclusively numeric float arrays (`single`/`double`) and published ROI/stimulus category labels.
+1. `sub-*/ripples/*_ripples.mat` and `sub-13/ses-*/ripples/*_ripples.mat` (128 files): ripple onset, peak and offset tables, rejection fractions, and a time vector in seconds.
+2. `sub-*/recall/` and `sub-13/ses-*/recall/` (48 files): `*_RecallEvents.mat` holds the names of the famous faces and places that were recalled (free text, for example "Aladin") with onset and offset times; `*_stimulilistrun1.mat` and `*_stimulilistrun2.mat` hold picture labels such as `Face040`. There is no voice audio.
+3. `group/` (7 files): group-level arrays with electrode names, anatomical region labels and event labels. `group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat` is the scrubbed file described above.
+
+What the text values do contain: the authors' own workstation folder paths, in which patient codes are replaced by `sub-XX` labels, and one toolbox folder path that includes a short form of an author's first name. Each file header also gives the 2019 date on which the authors saved the file, which is not a recording date.

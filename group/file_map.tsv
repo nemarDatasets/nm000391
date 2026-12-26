@@ -1,185 +1,185 @@
-path_in_this_dataset	zip_member	md5
-sub-01/ripples/sub-01_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB01/SUB01 faces RUN 1 ripples.mat	5c64dca64701da77711437e676885ebc
-sub-01/ripples/sub-01_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB01/SUB01 faces RUN 2 ripples.mat	1515a57877a1b5bd21bc05dc3fccac87
-sub-01/ripples/sub-01_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB01/SUB01 places RUN 1 ripples.mat	385456f46dedac5236278fa325fd0057
-sub-01/ripples/sub-01_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB01/SUB01 places RUN 2 ripples.mat	fe1dd7bd0a475e99a187875a18b3bad4
-sub-01/ripples/sub-01_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB01/SUB01 rest_baseline RUN 1 ripples.mat	f286eaf84122619d792177b53f12658c
-sub-01/ripples/sub-01_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB01/SUB01 rest_baseline RUN 2 ripples.mat	887c001d28dad32cdb07c9d790e4839b
-sub-01/ripples/sub-01_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB01/SUB01 stimuli RUN 1 ripples.mat	d2006d0268b7954d7e6e0e1fbc64d30e
-sub-01/ripples/sub-01_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB01/SUB01 stimuli RUN 2 ripples.mat	c35124a59750ae54c39ef1a2a80f5f66
-sub-02/ripples/sub-02_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB02/SUB02 faces RUN 1 ripples.mat	bfe3310540937b611a0a4a16e4243df0
-sub-02/ripples/sub-02_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB02/SUB02 faces RUN 2 ripples.mat	f6b535d993aa6fd345b8fc6644a44880
-sub-02/ripples/sub-02_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB02/SUB02 places RUN 1 ripples.mat	a967e8a4682741f645eea7ba07e3a3bf
-sub-02/ripples/sub-02_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB02/SUB02 places RUN 2 ripples.mat	6f93e8005cfccd8dd3fc0cd27a2df16f
-sub-02/ripples/sub-02_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB02/SUB02 rest_baseline RUN 1 ripples.mat	e70a5579737685fb06967131d92420cc
-sub-02/ripples/sub-02_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB02/SUB02 rest_baseline RUN 2 ripples.mat	9dc01bd50411dead1580593eef4d1d39
-sub-02/ripples/sub-02_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB02/SUB02 stimuli RUN 1 ripples.mat	13138a79c2904808f00ee58dbc3a8e72
-sub-02/ripples/sub-02_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB02/SUB02 stimuli RUN 2 ripples.mat	31c22df77fcbebec1c16ca1fa85c4dfa
-sub-03/ripples/sub-03_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB03/SUB03 faces RUN 1 ripples.mat	a521cc145d822c9bf4ee47d01631f790
-sub-03/ripples/sub-03_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB03/SUB03 faces RUN 2 ripples.mat	2a71ee8cef1339f0852f16033f99c5d6
-sub-03/ripples/sub-03_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB03/SUB03 places RUN 1 ripples.mat	c4a48fcc900c6104402ffd6d084d0367
-sub-03/ripples/sub-03_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB03/SUB03 places RUN 2 ripples.mat	1ff80469d7fb8aa1d6582a91f1ab38bb
-sub-03/ripples/sub-03_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB03/SUB03 rest_baseline RUN 1 ripples.mat	b0a863e89b873524f97564e39cbc6602
-sub-03/ripples/sub-03_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB03/SUB03 rest_baseline RUN 2 ripples.mat	0ad55a208cbad5e54d0991a8a8c506cc
-sub-03/ripples/sub-03_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB03/SUB03 stimuli RUN 1 ripples.mat	946c4b8296f54de856388fe649c55378
-sub-03/ripples/sub-03_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB03/SUB03 stimuli RUN 2 ripples.mat	3a8f922a3b72bd373bb951773653dd41
-sub-04/ripples/sub-04_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB04/SUB04 faces RUN 1 ripples.mat	17ec8f75d1f32f9d213c0975bb6a02b5
-sub-04/ripples/sub-04_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB04/SUB04 faces RUN 2 ripples.mat	a3c86a54d3c88b7b6283fcd7df9cf280
-sub-04/ripples/sub-04_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB04/SUB04 places RUN 1 ripples.mat	7665f4fd94210d964aa11a9a72eb5905
-sub-04/ripples/sub-04_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB04/SUB04 places RUN 2 ripples.mat	4fbd30f3a82145e8e513c92c65f7a0ef
-sub-04/ripples/sub-04_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB04/SUB04 rest_baseline RUN 1 ripples.mat	59fd11da6706f6cadfad54aa53c9bbad
-sub-04/ripples/sub-04_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB04/SUB04 rest_baseline RUN 2 ripples.mat	6f0f760895ab1ea2296e235d8e7add53
-sub-04/ripples/sub-04_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB04/SUB04 stimuli RUN 1 ripples.mat	3cac6d66fdd8ec31bcee472348ed7843
-sub-04/ripples/sub-04_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB04/SUB04 stimuli RUN 2 ripples.mat	2ee778511a1ab180fdb070a097f91a53
-sub-05/ripples/sub-05_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB05/SUB05 faces RUN 1 ripples.mat	acc2fe24a56e0d388f7794ca11513113
-sub-05/ripples/sub-05_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB05/SUB05 faces RUN 2 ripples.mat	90b696d0ae17e3a20a4a40584520c140
-sub-05/ripples/sub-05_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB05/SUB05 places RUN 1 ripples.mat	e8264be3df627077d47725ad733024ec
-sub-05/ripples/sub-05_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB05/SUB05 places RUN 2 ripples.mat	5bda17253db5e209919aa2bfe5eef39d
-sub-05/ripples/sub-05_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB05/SUB05 rest_baseline RUN 1 ripples.mat	687f53851f8fe1bcf36779cdf0e7de3a
-sub-05/ripples/sub-05_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB05/SUB05 rest_baseline RUN 2 ripples.mat	6100c76d61e1457b759178de7f7231af
-sub-05/ripples/sub-05_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB05/SUB05 stimuli RUN 1 ripples.mat	db40202fe3510b4ebea16b53cd3c4707
-sub-05/ripples/sub-05_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB05/SUB05 stimuli RUN 2 ripples.mat	ed1ce50818434c774efceba3a3c24f7f
-sub-06/ripples/sub-06_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB06/SUB06 faces RUN 1 ripples.mat	a5dd258cb27886d60d28f463a98d37f5
-sub-06/ripples/sub-06_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB06/SUB06 faces RUN 2 ripples.mat	9e170c2ad52b015c18b80ac4a79609e0
-sub-06/ripples/sub-06_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB06/SUB06 places RUN 1 ripples.mat	768219529496e9ea4c47fb516ed3c8ae
-sub-06/ripples/sub-06_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB06/SUB06 places RUN 2 ripples.mat	e5a9b8d7beab53b32964b8aa976d2bf1
-sub-06/ripples/sub-06_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB06/SUB06 rest_baseline RUN 1 ripples.mat	2abd3a9226732697399e7d9b5f910e23
-sub-06/ripples/sub-06_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB06/SUB06 rest_baseline RUN 2 ripples.mat	57eccaa08c03fab2208ff93871a4b282
-sub-06/ripples/sub-06_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB06/SUB06 stimuli RUN 1 ripples.mat	dfa68452ecb46ac7aa0ec0c026f6057c
-sub-06/ripples/sub-06_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB06/SUB06 stimuli RUN 2 ripples.mat	348dad7a24af5151684562bbe70c2d0d
-sub-07/ripples/sub-07_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB07/SUB07 faces RUN 1 ripples.mat	97818d83d51b759e66375ba7d05dcdef
-sub-07/ripples/sub-07_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB07/SUB07 faces RUN 2 ripples.mat	e587c7f0cbd83c071b0847fbf317bc90
-sub-07/ripples/sub-07_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB07/SUB07 places RUN 1 ripples.mat	fc8a36412be0db2e4e35dc56ba5d4bb0
-sub-07/ripples/sub-07_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB07/SUB07 places RUN 2 ripples.mat	bc670468553bdc6e77ccfdcbfcf25d25
-sub-07/ripples/sub-07_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB07/SUB07 rest_baseline RUN 1 ripples.mat	6b6b41cde467cb4d25345d4189c97ccd
-sub-07/ripples/sub-07_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB07/SUB07 rest_baseline RUN 2 ripples.mat	6cf35bbe72513bfd17a78b66dd340100
-sub-07/ripples/sub-07_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB07/SUB07 stimuli RUN 1 ripples.mat	1884ea6d8da249f682cec15a15d84e4f
-sub-07/ripples/sub-07_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB07/SUB07 stimuli RUN 2 ripples.mat	3067a3173d2630d50483c8f661fffab6
-sub-08/ripples/sub-08_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB08/SUB08 faces RUN 1 ripples.mat	4798cc49c7166ebe0919348e204c1d85
-sub-08/ripples/sub-08_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB08/SUB08 faces RUN 2 ripples.mat	eb9573c313cb5d9d960c546c523ba63e
-sub-08/ripples/sub-08_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB08/SUB08 places RUN 1 ripples.mat	dc9be889c177f25e184028d7c7e06999
-sub-08/ripples/sub-08_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB08/SUB08 places RUN 2 ripples.mat	b27885ded2d33fc24a160f9b7762b031
-sub-08/ripples/sub-08_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB08/SUB08 rest_baseline RUN 1 ripples.mat	693c825f7f9a7b2f4e7234350658355c
-sub-08/ripples/sub-08_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB08/SUB08 rest_baseline RUN 2 ripples.mat	52adc11597a6c9da69acfaf78f48b1e6
-sub-08/ripples/sub-08_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB08/SUB08 stimuli RUN 1 ripples.mat	67b93a4ab973c82ac79c0a6314a93445
-sub-08/ripples/sub-08_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB08/SUB08 stimuli RUN 2 ripples.mat	8bb1416a73aebf325ddbeea94d3c62b2
-sub-09/ripples/sub-09_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB09/SUB09 faces RUN 1 ripples.mat	45c81f47dfd6cc92a9c8111cc7b3587c
-sub-09/ripples/sub-09_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB09/SUB09 faces RUN 2 ripples.mat	d87b6c7a9e05afc956cc570d9123daaa
-sub-09/ripples/sub-09_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB09/SUB09 places RUN 1 ripples.mat	7bbaa9f7e4455b6be660cef4d252141c
-sub-09/ripples/sub-09_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB09/SUB09 places RUN 2 ripples.mat	fbe25fd534bea39bfec6c3d8d3813f0c
-sub-09/ripples/sub-09_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB09/SUB09 rest_baseline RUN 1 ripples.mat	e622c0b1860630ef44e205bd0eceab02
-sub-09/ripples/sub-09_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB09/SUB09 rest_baseline RUN 2 ripples.mat	706f9939fa314cb369766add40f4d253
-sub-09/ripples/sub-09_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB09/SUB09 stimuli RUN 1 ripples.mat	4e51728f83f41974143a9486d00ff863
-sub-09/ripples/sub-09_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB09/SUB09 stimuli RUN 2 ripples.mat	052e200428db3fc9635afecf27d1ab90
-sub-10/ripples/sub-10_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB10/SUB10 faces RUN 1 ripples.mat	3456b7d514e268c2d5da4a16a66af174
-sub-10/ripples/sub-10_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB10/SUB10 faces RUN 2 ripples.mat	31e820a519f594b9064b4677562c6a48
-sub-10/ripples/sub-10_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB10/SUB10 places RUN 1 ripples.mat	c1e81df824aea1122cfa8d9af5743827
-sub-10/ripples/sub-10_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB10/SUB10 places RUN 2 ripples.mat	cdfbfd7b4bb69127733721bf9d796182
-sub-10/ripples/sub-10_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB10/SUB10 rest_baseline RUN 1 ripples.mat	9b901d1677c2e2d2cc85cd5ba5e7de73
-sub-10/ripples/sub-10_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB10/SUB10 rest_baseline RUN 2 ripples.mat	7233f19a942e1ab5dc384c7e6dea4c21
-sub-10/ripples/sub-10_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB10/SUB10 stimuli RUN 1 ripples.mat	982edf050e58692beb21ddbd7040889b
-sub-10/ripples/sub-10_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB10/SUB10 stimuli RUN 2 ripples.mat	dbc20d9cecbd6b79e5182795bc1153e5
-sub-11/ripples/sub-11_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB11/SUB11 faces RUN 1 ripples.mat	1b62a299975dc4f44fb14ce334692583
-sub-11/ripples/sub-11_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB11/SUB11 faces RUN 2 ripples.mat	0a3ff7debc14bc0fd1fe00f41f1404d6
-sub-11/ripples/sub-11_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB11/SUB11 places RUN 1 ripples.mat	1deb9a36e80afac0d41b0f95ef5db9e6
-sub-11/ripples/sub-11_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB11/SUB11 places RUN 2 ripples.mat	3352976e8845037eb1da8b6aef922007
-sub-11/ripples/sub-11_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB11/SUB11 rest_baseline RUN 1 ripples.mat	fa8ee017a98010ec4fa24777d0439fbc
-sub-11/ripples/sub-11_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB11/SUB11 rest_baseline RUN 2 ripples.mat	797be59a39c5c4bbefb4e130068b5344
-sub-11/ripples/sub-11_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB11/SUB11 stimuli RUN 1 ripples.mat	d705f1fbc0ccd6f65ec246369f2e50a6
-sub-11/ripples/sub-11_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB11/SUB11 stimuli RUN 2 ripples.mat	4840b0555b34cdb994f80c74ab1cfe84
-sub-12/ripples/sub-12_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB12/SUB12 faces RUN 1 ripples.mat	f9b9661433172de1b39ecac8be20a006
-sub-12/ripples/sub-12_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB12/SUB12 faces RUN 2 ripples.mat	b30ed3bec727cb3031b2983a518e35e1
-sub-12/ripples/sub-12_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB12/SUB12 places RUN 1 ripples.mat	49bb3ed4ace40df1fd3e42defa134e1e
-sub-12/ripples/sub-12_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB12/SUB12 places RUN 2 ripples.mat	d1c12c53abdff4611559054ce2c09bc4
-sub-12/ripples/sub-12_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB12/SUB12 rest_baseline RUN 1 ripples.mat	6465d2bbf53326621fe5d703cd485744
-sub-12/ripples/sub-12_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB12/SUB12 rest_baseline RUN 2 ripples.mat	08290b1f1b81583dfa385a7afa365480
-sub-12/ripples/sub-12_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB12/SUB12 stimuli RUN 1 ripples.mat	5da31093dc3bfe684a5ccd8a9e392e52
-sub-12/ripples/sub-12_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB12/SUB12 stimuli RUN 2 ripples.mat	f6cb0f125083d0c2e0ace15272c51857
-sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13/SUB13 faces RUN 1 ripples.mat	2d1b64e95137c7101d81327a84e52fad
-sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13/SUB13 faces RUN 2 ripples.mat	bd7bc70930b59d3a591f864164c79f82
-sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13/SUB13 places RUN 1 ripples.mat	bad772ee054746c81b671c34f91ae2f3
-sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13/SUB13 places RUN 2 ripples.mat	a6df736e4d1e1dfdde1df94ec789885e
-sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13/SUB13 rest_baseline RUN 1 ripples.mat	d77d08b200b37aa2103cc0a6c67b2bdc
-sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13/SUB13 rest_baseline RUN 2 ripples.mat	b96e31e55a5384111bffae266e3688db
-sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13/SUB13 stimuli RUN 1 ripples.mat	5dfe532ff49cae8b17022c1b7d3bc3b2
-sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13/SUB13 stimuli RUN 2 ripples.mat	1f97000db93ed33e7008bfeb680f8a8b
-sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13b/SUB13b faces RUN 1 ripples.mat	2c1de53992ece80a55ae47e5b2ed6541
-sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13b/SUB13b faces RUN 2 ripples.mat	d67e6b7f0e7d19b0eb0d51e030a1db60
-sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13b/SUB13b places RUN 1 ripples.mat	a5b3e1f70425ab614bac8ff3d9513880
-sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13b/SUB13b places RUN 2 ripples.mat	4962dc3c9f27b3009316c8990167a9c0
-sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13b/SUB13b rest_baseline RUN 1 ripples.mat	b6a54d5f5a66bfdd02bd2943f110a057
-sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13b/SUB13b rest_baseline RUN 2 ripples.mat	e2f6eca735cd210264dbe39cc1dc2ef6
-sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13b/SUB13b stimuli RUN 1 ripples.mat	5d7ae00a6c839e22c6914943ea8fa4ad
-sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB13b/SUB13b stimuli RUN 2 ripples.mat	9b75650bfc1d005a0a46ef103f2a7db3
-sub-14/ripples/sub-14_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB14/SUB14 faces RUN 1 ripples.mat	74abaf81effc22884af24a64f4b92699
-sub-14/ripples/sub-14_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB14/SUB14 faces RUN 2 ripples.mat	e25c9e70f901c648357bbb10089f738f
-sub-14/ripples/sub-14_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB14/SUB14 places RUN 1 ripples.mat	475dec1bf33bb640c8bf9b9db08e6daf
-sub-14/ripples/sub-14_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB14/SUB14 places RUN 2 ripples.mat	d97a2c6febf0e22a4ad099de79d6c767
-sub-14/ripples/sub-14_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB14/SUB14 rest_baseline RUN 1 ripples.mat	5591a45f988a61daef66583d8bc57ebd
-sub-14/ripples/sub-14_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB14/SUB14 rest_baseline RUN 2 ripples.mat	83f65da9c14e508aaa45f4a3f9caa8fa
-sub-14/ripples/sub-14_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB14/SUB14 stimuli RUN 1 ripples.mat	8c13799c7911dc5ea33d7ed0958348e6
-sub-14/ripples/sub-14_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB14/SUB14 stimuli RUN 2 ripples.mat	f920cbe98342e3334b4c6182380f9664
-sub-15/ripples/sub-15_task-faces_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB15/SUB15 faces RUN 1 ripples.mat	fd240e278bd2145c48e1e01feab3f11b
-sub-15/ripples/sub-15_task-faces_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB15/SUB15 faces RUN 2 ripples.mat	8a3c12bfdcaf45515d8e8870037f0ee9
-sub-15/ripples/sub-15_task-places_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB15/SUB15 places RUN 1 ripples.mat	3e6aedf171eae2261567b2ccdf42ad5e
-sub-15/ripples/sub-15_task-places_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB15/SUB15 places RUN 2 ripples.mat	63d38852986300536c1c066d77d70651
-sub-15/ripples/sub-15_task-restbaseline_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB15/SUB15 rest_baseline RUN 1 ripples.mat	9db16c95b1c257f4992f3c11965b0da3
-sub-15/ripples/sub-15_task-restbaseline_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB15/SUB15 rest_baseline RUN 2 ripples.mat	3b93ed61ca7b417f43d637846820ff37
-sub-15/ripples/sub-15_task-stimuli_run-1_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB15/SUB15 stimuli RUN 1 ripples.mat	c2e1fd62facf80bf5836263a86a44b4a
-sub-15/ripples/sub-15_task-stimuli_run-2_ripples.mat	Ripple_detection/ripple_times/Ripple_times_hamming_2-4std_70-180Hz_40Hz_20ms_30ms/SUB15/SUB15 stimuli RUN 2 ripples.mat	ec5e92ac10025bfae3baf0464e1c74fe
-sub-01/recall/sub-01_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB01/stimuli_list_run_1.mat	21df732067ef484a4ef022416436838a
-sub-01/recall/sub-01_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB01/stimuli_list_run_2.mat	d987c30050f788fd0f91418e356a0b81
-sub-01/recall/sub-01_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB01/SUB01_RecallEvents.mat	88de55891cd53d6287badae688daf09f
-sub-02/recall/sub-02_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB02/stimuli_list_run_1.mat	d17de921906ef9f9d06f1f6c51646df1
-sub-02/recall/sub-02_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB02/stimuli_list_run_2.mat	f7ac5c5a4554b19a17460182737759fa
-sub-02/recall/sub-02_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB02/SUB02_RecallEvents.mat	5205f99e5edd450b67eb4802c570a5e9
-sub-03/recall/sub-03_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB03/stimuli_list_run_1.mat	b2f289bb44450fb5527c01480f7ce584
-sub-03/recall/sub-03_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB03/stimuli_list_run_2.mat	475edb4e9d95287bb76de3b8316f6967
-sub-03/recall/sub-03_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB03/SUB03_RecallEvents.mat	07ab9fca9ef3102694a26192ac9d06f2
-sub-04/recall/sub-04_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB04/stimuli_list_run_1.mat	7bc8ae4ba9ca82a19b9b2626db37e225
-sub-04/recall/sub-04_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB04/stimuli_list_run_2.mat	48ffbc65579a3a0974f42dc8ef66d973
-sub-04/recall/sub-04_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB04/SUB04_RecallEvents.mat	2704de65fcf42b1c69ffdb7fae804803
-sub-05/recall/sub-05_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB05/stimuli_list_run_1.mat	e7c8a58e68088304e5a8bdf00cb07cee
-sub-05/recall/sub-05_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB05/stimuli_list_run_2.mat	c68486adc264bef16617386634f32411
-sub-05/recall/sub-05_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB05/SUB05_RecallEvents.mat	d5722c79b5bd7475ce479b28b0a02c5f
-sub-06/recall/sub-06_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB06/stimuli_list_run_1.mat	a7cbdcb774f5048f945f5665a3ed9f9e
-sub-06/recall/sub-06_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB06/stimuli_list_run_2.mat	074a6cecca177e74e096dd0bdc56351a
-sub-06/recall/sub-06_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB06/SUB06_RecallEvents.mat	18f8b3a1c4f36f21406a5d01bf45093e
-sub-07/recall/sub-07_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB07/stimuli_list_run_1.mat	4b22e513474b592ef7d6063ba4dda3d2
-sub-07/recall/sub-07_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB07/stimuli_list_run_2.mat	ee0657ebd2b572c14ad92c43ef0532fb
-sub-07/recall/sub-07_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB07/SUB07_RecallEvents.mat	219b18305ddb168f77132eeefc8c96e5
-sub-08/recall/sub-08_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB08/stimuli_list_run_1.mat	2f470b24c4f8c213bbcbe32f16cc6695
-sub-08/recall/sub-08_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB08/stimuli_list_run_2.mat	70628e4f936acf743ddba0844b388bc3
-sub-08/recall/sub-08_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB08/SUB08_RecallEvents.mat	f400e20baff189d9dacffd532ea96e66
-sub-09/recall/sub-09_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB09/stimuli_list_run_1.mat	683627f9621e477663785fafd36e4979
-sub-09/recall/sub-09_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB09/stimuli_list_run_2.mat	4a974c4ca314eab5353a32c68eef9ac5
-sub-09/recall/sub-09_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB09/SUB09_RecallEvents.mat	724abb1f6c5cc2f54edf43098a120250
-sub-10/recall/sub-10_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB10/stimuli_list_run_1.mat	0e6c5774f2cbee973334efaa84a002b5
-sub-10/recall/sub-10_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB10/stimuli_list_run_2.mat	caeee6721a81e28a8bcc6f34ac02ed05
-sub-10/recall/sub-10_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB10/SUB10_RecallEvents.mat	fc7ebfae872f380926808385c981e6d1
-sub-11/recall/sub-11_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB11/stimuli_list_run_1.mat	19b9d3aecc42426e8ec0222394c2ca10
-sub-11/recall/sub-11_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB11/stimuli_list_run_2.mat	375d92eb8958866b4e710545be436a16
-sub-11/recall/sub-11_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB11/SUB11_RecallEvents.mat	ff021d2cea893b2877b4483cd5bde497
-sub-12/recall/sub-12_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB12/stimuli_list_run_1.mat	1ced34d7355d1fb2a31de3b7bc75e4cd
-sub-12/recall/sub-12_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB12/stimuli_list_run_2.mat	24b9aa123e0720b57a441192a15cb91e
-sub-12/recall/sub-12_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB12/SUB12_RecallEvents.mat	1a5bbeb0fcb8d42f68ded87a27e3378f
-sub-13/ses-implant1/recall/sub-13_ses-implant1_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB13/stimuli_list_run_1.mat	4e675cc59afd3aed13c5a86ad341be30
-sub-13/ses-implant1/recall/sub-13_ses-implant1_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB13/stimuli_list_run_2.mat	57b150a803b01e439f020c8323e95d31
-sub-13/ses-implant1/recall/sub-13_ses-implant1_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB13/SUB13_RecallEvents.mat	336cce1e5e1b25188ec8246cf92db39d
-sub-13/ses-implant2/recall/sub-13_ses-implant2_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB13b/stimuli_list_run_1.mat	a0168df21cd9d01647b506302481ae86
-sub-13/ses-implant2/recall/sub-13_ses-implant2_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB13b/stimuli_list_run_2.mat	7de28b361f677945f88e2400123b4bc1
-sub-13/ses-implant2/recall/sub-13_ses-implant2_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB13b/SUB13b_RecallEvents.mat	934e57f520dadd8bf2af3a69fda15182
-sub-14/recall/sub-14_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB14/stimuli_list_run_1.mat	61aba4a2e67cb1472d7e10450dd7d6b0
-sub-14/recall/sub-14_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB14/stimuli_list_run_2.mat	40be3ec7a9d1b5fe3077db9dfebb3edb
-sub-14/recall/sub-14_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB14/SUB14_RecallEvents.mat	a6621b90d9bde787181803076c3acbc0
-sub-15/recall/sub-15_stimulilistrun1.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB15/stimuli_list_run_1.mat	8ca5073f7188ea45c980e9d3544ba794
-sub-15/recall/sub-15_stimulilistrun2.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB15/stimuli_list_run_2.mat	4f72e955ef4e2487c0f5880cd1247d19
-sub-15/recall/sub-15_RecallEvents.mat	Ripple_rate_and_psth_analyses/data/Recall_events_data/SUB15/SUB15_RecallEvents.mat	682bfbc89b67994503aba14497fe7374
-group/multivariate_pattern_analysis_and_recall_decoder/data/multivariate_pattern_all_visual_channels.mat	multivariate_pattern_analysis_and_recall_decoder/data/multivariate_pattern_all_visual_channels.mat	cc0f7c1c3d4b974b38818281eca979bd
-group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat	Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat (scrubbed)	9ae2847f061be6a356e48676399feb27
-group/Ripple_detection/data/Recall_and_memory_search_periods.mat	Ripple_detection/data/Recall_and_memory_search_periods.mat	361622367c6bdeb708003bb884707442
-group/Ripple_detection/figures/stats/recall_and_search_durations/recall_search_duration_in_each_patient.csv	Ripple_detection/figures/stats/recall_and_search_durations/recall_search_duration_in_each_patient.csv	a1714ff5bd466966a31ced753e576213
-group/Ripple_rate_and_psth_analyses/data/ripple_psth_data.mat	Ripple_rate_and_psth_analyses/data/ripple_psth_data.mat	7fc8b64e832b8c376e420f12a5333119
-group/Ripple_triggered_averages-cortex_category_selective/data/RTA_category_selective_channels.mat	Ripple_triggered_averages-cortex_category_selective/data/RTA_category_selective_channels.mat	d19b97983456598c79ba20279e6d16d8
-group/Ripple_triggered_averages-hippocampus/data/RTA_hippocampus.mat	Ripple_triggered_averages-hippocampus/data/RTA_hippocampus.mat	c7cd663bcf72bdead6470f10f491c07c
-group/Ripple_triggered_cortical_reactivation_across_visual_ROIs/data/RTA_all_visual_channels.mat	Ripple_triggered_cortical_reactivation_across_visual_ROIs/data/RTA_all_visual_channels.mat	a0c0c02f76635ff1e7ae441f0f166f2a
+path_in_this_dataset	md5
+sub-01/ripples/sub-01_task-faces_run-1_ripples.mat	5c64dca64701da77711437e676885ebc
+sub-01/ripples/sub-01_task-faces_run-2_ripples.mat	1515a57877a1b5bd21bc05dc3fccac87
+sub-01/ripples/sub-01_task-places_run-1_ripples.mat	385456f46dedac5236278fa325fd0057
+sub-01/ripples/sub-01_task-places_run-2_ripples.mat	fe1dd7bd0a475e99a187875a18b3bad4
+sub-01/ripples/sub-01_task-restbaseline_run-1_ripples.mat	f286eaf84122619d792177b53f12658c
+sub-01/ripples/sub-01_task-restbaseline_run-2_ripples.mat	887c001d28dad32cdb07c9d790e4839b
+sub-01/ripples/sub-01_task-stimuli_run-1_ripples.mat	d2006d0268b7954d7e6e0e1fbc64d30e
+sub-01/ripples/sub-01_task-stimuli_run-2_ripples.mat	c35124a59750ae54c39ef1a2a80f5f66
+sub-02/ripples/sub-02_task-faces_run-1_ripples.mat	bfe3310540937b611a0a4a16e4243df0
+sub-02/ripples/sub-02_task-faces_run-2_ripples.mat	f6b535d993aa6fd345b8fc6644a44880
+sub-02/ripples/sub-02_task-places_run-1_ripples.mat	a967e8a4682741f645eea7ba07e3a3bf
+sub-02/ripples/sub-02_task-places_run-2_ripples.mat	6f93e8005cfccd8dd3fc0cd27a2df16f
+sub-02/ripples/sub-02_task-restbaseline_run-1_ripples.mat	e70a5579737685fb06967131d92420cc
+sub-02/ripples/sub-02_task-restbaseline_run-2_ripples.mat	9dc01bd50411dead1580593eef4d1d39
+sub-02/ripples/sub-02_task-stimuli_run-1_ripples.mat	13138a79c2904808f00ee58dbc3a8e72
+sub-02/ripples/sub-02_task-stimuli_run-2_ripples.mat	31c22df77fcbebec1c16ca1fa85c4dfa
+sub-03/ripples/sub-03_task-faces_run-1_ripples.mat	a521cc145d822c9bf4ee47d01631f790
+sub-03/ripples/sub-03_task-faces_run-2_ripples.mat	2a71ee8cef1339f0852f16033f99c5d6
+sub-03/ripples/sub-03_task-places_run-1_ripples.mat	c4a48fcc900c6104402ffd6d084d0367
+sub-03/ripples/sub-03_task-places_run-2_ripples.mat	1ff80469d7fb8aa1d6582a91f1ab38bb
+sub-03/ripples/sub-03_task-restbaseline_run-1_ripples.mat	b0a863e89b873524f97564e39cbc6602
+sub-03/ripples/sub-03_task-restbaseline_run-2_ripples.mat	0ad55a208cbad5e54d0991a8a8c506cc
+sub-03/ripples/sub-03_task-stimuli_run-1_ripples.mat	946c4b8296f54de856388fe649c55378
+sub-03/ripples/sub-03_task-stimuli_run-2_ripples.mat	3a8f922a3b72bd373bb951773653dd41
+sub-04/ripples/sub-04_task-faces_run-1_ripples.mat	17ec8f75d1f32f9d213c0975bb6a02b5
+sub-04/ripples/sub-04_task-faces_run-2_ripples.mat	a3c86a54d3c88b7b6283fcd7df9cf280
+sub-04/ripples/sub-04_task-places_run-1_ripples.mat	7665f4fd94210d964aa11a9a72eb5905
+sub-04/ripples/sub-04_task-places_run-2_ripples.mat	4fbd30f3a82145e8e513c92c65f7a0ef
+sub-04/ripples/sub-04_task-restbaseline_run-1_ripples.mat	59fd11da6706f6cadfad54aa53c9bbad
+sub-04/ripples/sub-04_task-restbaseline_run-2_ripples.mat	6f0f760895ab1ea2296e235d8e7add53
+sub-04/ripples/sub-04_task-stimuli_run-1_ripples.mat	3cac6d66fdd8ec31bcee472348ed7843
+sub-04/ripples/sub-04_task-stimuli_run-2_ripples.mat	2ee778511a1ab180fdb070a097f91a53
+sub-05/ripples/sub-05_task-faces_run-1_ripples.mat	acc2fe24a56e0d388f7794ca11513113
+sub-05/ripples/sub-05_task-faces_run-2_ripples.mat	90b696d0ae17e3a20a4a40584520c140
+sub-05/ripples/sub-05_task-places_run-1_ripples.mat	e8264be3df627077d47725ad733024ec
+sub-05/ripples/sub-05_task-places_run-2_ripples.mat	5bda17253db5e209919aa2bfe5eef39d
+sub-05/ripples/sub-05_task-restbaseline_run-1_ripples.mat	687f53851f8fe1bcf36779cdf0e7de3a
+sub-05/ripples/sub-05_task-restbaseline_run-2_ripples.mat	6100c76d61e1457b759178de7f7231af
+sub-05/ripples/sub-05_task-stimuli_run-1_ripples.mat	db40202fe3510b4ebea16b53cd3c4707
+sub-05/ripples/sub-05_task-stimuli_run-2_ripples.mat	ed1ce50818434c774efceba3a3c24f7f
+sub-06/ripples/sub-06_task-faces_run-1_ripples.mat	a5dd258cb27886d60d28f463a98d37f5
+sub-06/ripples/sub-06_task-faces_run-2_ripples.mat	9e170c2ad52b015c18b80ac4a79609e0
+sub-06/ripples/sub-06_task-places_run-1_ripples.mat	768219529496e9ea4c47fb516ed3c8ae
+sub-06/ripples/sub-06_task-places_run-2_ripples.mat	e5a9b8d7beab53b32964b8aa976d2bf1
+sub-06/ripples/sub-06_task-restbaseline_run-1_ripples.mat	2abd3a9226732697399e7d9b5f910e23
+sub-06/ripples/sub-06_task-restbaseline_run-2_ripples.mat	57eccaa08c03fab2208ff93871a4b282
+sub-06/ripples/sub-06_task-stimuli_run-1_ripples.mat	dfa68452ecb46ac7aa0ec0c026f6057c
+sub-06/ripples/sub-06_task-stimuli_run-2_ripples.mat	348dad7a24af5151684562bbe70c2d0d
+sub-07/ripples/sub-07_task-faces_run-1_ripples.mat	97818d83d51b759e66375ba7d05dcdef
+sub-07/ripples/sub-07_task-faces_run-2_ripples.mat	e587c7f0cbd83c071b0847fbf317bc90
+sub-07/ripples/sub-07_task-places_run-1_ripples.mat	fc8a36412be0db2e4e35dc56ba5d4bb0
+sub-07/ripples/sub-07_task-places_run-2_ripples.mat	bc670468553bdc6e77ccfdcbfcf25d25
+sub-07/ripples/sub-07_task-restbaseline_run-1_ripples.mat	6b6b41cde467cb4d25345d4189c97ccd
+sub-07/ripples/sub-07_task-restbaseline_run-2_ripples.mat	6cf35bbe72513bfd17a78b66dd340100
+sub-07/ripples/sub-07_task-stimuli_run-1_ripples.mat	1884ea6d8da249f682cec15a15d84e4f
+sub-07/ripples/sub-07_task-stimuli_run-2_ripples.mat	3067a3173d2630d50483c8f661fffab6
+sub-08/ripples/sub-08_task-faces_run-1_ripples.mat	4798cc49c7166ebe0919348e204c1d85
+sub-08/ripples/sub-08_task-faces_run-2_ripples.mat	eb9573c313cb5d9d960c546c523ba63e
+sub-08/ripples/sub-08_task-places_run-1_ripples.mat	dc9be889c177f25e184028d7c7e06999
+sub-08/ripples/sub-08_task-places_run-2_ripples.mat	b27885ded2d33fc24a160f9b7762b031
+sub-08/ripples/sub-08_task-restbaseline_run-1_ripples.mat	693c825f7f9a7b2f4e7234350658355c
+sub-08/ripples/sub-08_task-restbaseline_run-2_ripples.mat	52adc11597a6c9da69acfaf78f48b1e6
+sub-08/ripples/sub-08_task-stimuli_run-1_ripples.mat	67b93a4ab973c82ac79c0a6314a93445
+sub-08/ripples/sub-08_task-stimuli_run-2_ripples.mat	8bb1416a73aebf325ddbeea94d3c62b2
+sub-09/ripples/sub-09_task-faces_run-1_ripples.mat	45c81f47dfd6cc92a9c8111cc7b3587c
+sub-09/ripples/sub-09_task-faces_run-2_ripples.mat	d87b6c7a9e05afc956cc570d9123daaa
+sub-09/ripples/sub-09_task-places_run-1_ripples.mat	7bbaa9f7e4455b6be660cef4d252141c
+sub-09/ripples/sub-09_task-places_run-2_ripples.mat	fbe25fd534bea39bfec6c3d8d3813f0c
+sub-09/ripples/sub-09_task-restbaseline_run-1_ripples.mat	e622c0b1860630ef44e205bd0eceab02
+sub-09/ripples/sub-09_task-restbaseline_run-2_ripples.mat	706f9939fa314cb369766add40f4d253
+sub-09/ripples/sub-09_task-stimuli_run-1_ripples.mat	4e51728f83f41974143a9486d00ff863
+sub-09/ripples/sub-09_task-stimuli_run-2_ripples.mat	052e200428db3fc9635afecf27d1ab90
+sub-10/ripples/sub-10_task-faces_run-1_ripples.mat	3456b7d514e268c2d5da4a16a66af174
+sub-10/ripples/sub-10_task-faces_run-2_ripples.mat	31e820a519f594b9064b4677562c6a48
+sub-10/ripples/sub-10_task-places_run-1_ripples.mat	c1e81df824aea1122cfa8d9af5743827
+sub-10/ripples/sub-10_task-places_run-2_ripples.mat	cdfbfd7b4bb69127733721bf9d796182
+sub-10/ripples/sub-10_task-restbaseline_run-1_ripples.mat	9b901d1677c2e2d2cc85cd5ba5e7de73
+sub-10/ripples/sub-10_task-restbaseline_run-2_ripples.mat	7233f19a942e1ab5dc384c7e6dea4c21
+sub-10/ripples/sub-10_task-stimuli_run-1_ripples.mat	982edf050e58692beb21ddbd7040889b
+sub-10/ripples/sub-10_task-stimuli_run-2_ripples.mat	dbc20d9cecbd6b79e5182795bc1153e5
+sub-11/ripples/sub-11_task-faces_run-1_ripples.mat	1b62a299975dc4f44fb14ce334692583
+sub-11/ripples/sub-11_task-faces_run-2_ripples.mat	0a3ff7debc14bc0fd1fe00f41f1404d6
+sub-11/ripples/sub-11_task-places_run-1_ripples.mat	1deb9a36e80afac0d41b0f95ef5db9e6
+sub-11/ripples/sub-11_task-places_run-2_ripples.mat	3352976e8845037eb1da8b6aef922007
+sub-11/ripples/sub-11_task-restbaseline_run-1_ripples.mat	fa8ee017a98010ec4fa24777d0439fbc
+sub-11/ripples/sub-11_task-restbaseline_run-2_ripples.mat	797be59a39c5c4bbefb4e130068b5344
+sub-11/ripples/sub-11_task-stimuli_run-1_ripples.mat	d705f1fbc0ccd6f65ec246369f2e50a6
+sub-11/ripples/sub-11_task-stimuli_run-2_ripples.mat	4840b0555b34cdb994f80c74ab1cfe84
+sub-12/ripples/sub-12_task-faces_run-1_ripples.mat	f9b9661433172de1b39ecac8be20a006
+sub-12/ripples/sub-12_task-faces_run-2_ripples.mat	b30ed3bec727cb3031b2983a518e35e1
+sub-12/ripples/sub-12_task-places_run-1_ripples.mat	49bb3ed4ace40df1fd3e42defa134e1e
+sub-12/ripples/sub-12_task-places_run-2_ripples.mat	d1c12c53abdff4611559054ce2c09bc4
+sub-12/ripples/sub-12_task-restbaseline_run-1_ripples.mat	6465d2bbf53326621fe5d703cd485744
+sub-12/ripples/sub-12_task-restbaseline_run-2_ripples.mat	08290b1f1b81583dfa385a7afa365480
+sub-12/ripples/sub-12_task-stimuli_run-1_ripples.mat	5da31093dc3bfe684a5ccd8a9e392e52
+sub-12/ripples/sub-12_task-stimuli_run-2_ripples.mat	f6cb0f125083d0c2e0ace15272c51857
+sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-faces_run-1_ripples.mat	2d1b64e95137c7101d81327a84e52fad
+sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-faces_run-2_ripples.mat	bd7bc70930b59d3a591f864164c79f82
+sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-places_run-1_ripples.mat	bad772ee054746c81b671c34f91ae2f3
+sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-places_run-2_ripples.mat	a6df736e4d1e1dfdde1df94ec789885e
+sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-restbaseline_run-1_ripples.mat	d77d08b200b37aa2103cc0a6c67b2bdc
+sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-restbaseline_run-2_ripples.mat	b96e31e55a5384111bffae266e3688db
+sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-stimuli_run-1_ripples.mat	5dfe532ff49cae8b17022c1b7d3bc3b2
+sub-13/ses-implant1/ripples/sub-13_ses-implant1_task-stimuli_run-2_ripples.mat	1f97000db93ed33e7008bfeb680f8a8b
+sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-faces_run-1_ripples.mat	2c1de53992ece80a55ae47e5b2ed6541
+sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-faces_run-2_ripples.mat	d67e6b7f0e7d19b0eb0d51e030a1db60
+sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-places_run-1_ripples.mat	a5b3e1f70425ab614bac8ff3d9513880
+sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-places_run-2_ripples.mat	4962dc3c9f27b3009316c8990167a9c0
+sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-restbaseline_run-1_ripples.mat	b6a54d5f5a66bfdd02bd2943f110a057
+sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-restbaseline_run-2_ripples.mat	e2f6eca735cd210264dbe39cc1dc2ef6
+sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-stimuli_run-1_ripples.mat	5d7ae00a6c839e22c6914943ea8fa4ad
+sub-13/ses-implant2/ripples/sub-13_ses-implant2_task-stimuli_run-2_ripples.mat	9b75650bfc1d005a0a46ef103f2a7db3
+sub-14/ripples/sub-14_task-faces_run-1_ripples.mat	74abaf81effc22884af24a64f4b92699
+sub-14/ripples/sub-14_task-faces_run-2_ripples.mat	e25c9e70f901c648357bbb10089f738f
+sub-14/ripples/sub-14_task-places_run-1_ripples.mat	475dec1bf33bb640c8bf9b9db08e6daf
+sub-14/ripples/sub-14_task-places_run-2_ripples.mat	d97a2c6febf0e22a4ad099de79d6c767
+sub-14/ripples/sub-14_task-restbaseline_run-1_ripples.mat	5591a45f988a61daef66583d8bc57ebd
+sub-14/ripples/sub-14_task-restbaseline_run-2_ripples.mat	83f65da9c14e508aaa45f4a3f9caa8fa
+sub-14/ripples/sub-14_task-stimuli_run-1_ripples.mat	8c13799c7911dc5ea33d7ed0958348e6
+sub-14/ripples/sub-14_task-stimuli_run-2_ripples.mat	f920cbe98342e3334b4c6182380f9664
+sub-15/ripples/sub-15_task-faces_run-1_ripples.mat	fd240e278bd2145c48e1e01feab3f11b
+sub-15/ripples/sub-15_task-faces_run-2_ripples.mat	8a3c12bfdcaf45515d8e8870037f0ee9
+sub-15/ripples/sub-15_task-places_run-1_ripples.mat	3e6aedf171eae2261567b2ccdf42ad5e
+sub-15/ripples/sub-15_task-places_run-2_ripples.mat	63d38852986300536c1c066d77d70651
+sub-15/ripples/sub-15_task-restbaseline_run-1_ripples.mat	9db16c95b1c257f4992f3c11965b0da3
+sub-15/ripples/sub-15_task-restbaseline_run-2_ripples.mat	3b93ed61ca7b417f43d637846820ff37
+sub-15/ripples/sub-15_task-stimuli_run-1_ripples.mat	c2e1fd62facf80bf5836263a86a44b4a
+sub-15/ripples/sub-15_task-stimuli_run-2_ripples.mat	ec5e92ac10025bfae3baf0464e1c74fe
+sub-01/recall/sub-01_stimulilistrun1.mat	21df732067ef484a4ef022416436838a
+sub-01/recall/sub-01_stimulilistrun2.mat	d987c30050f788fd0f91418e356a0b81
+sub-01/recall/sub-01_RecallEvents.mat	88de55891cd53d6287badae688daf09f
+sub-02/recall/sub-02_stimulilistrun1.mat	d17de921906ef9f9d06f1f6c51646df1
+sub-02/recall/sub-02_stimulilistrun2.mat	f7ac5c5a4554b19a17460182737759fa
+sub-02/recall/sub-02_RecallEvents.mat	5205f99e5edd450b67eb4802c570a5e9
+sub-03/recall/sub-03_stimulilistrun1.mat	b2f289bb44450fb5527c01480f7ce584
+sub-03/recall/sub-03_stimulilistrun2.mat	475edb4e9d95287bb76de3b8316f6967
+sub-03/recall/sub-03_RecallEvents.mat	07ab9fca9ef3102694a26192ac9d06f2
+sub-04/recall/sub-04_stimulilistrun1.mat	7bc8ae4ba9ca82a19b9b2626db37e225
+sub-04/recall/sub-04_stimulilistrun2.mat	48ffbc65579a3a0974f42dc8ef66d973
+sub-04/recall/sub-04_RecallEvents.mat	2704de65fcf42b1c69ffdb7fae804803
+sub-05/recall/sub-05_stimulilistrun1.mat	e7c8a58e68088304e5a8bdf00cb07cee
+sub-05/recall/sub-05_stimulilistrun2.mat	c68486adc264bef16617386634f32411
+sub-05/recall/sub-05_RecallEvents.mat	d5722c79b5bd7475ce479b28b0a02c5f
+sub-06/recall/sub-06_stimulilistrun1.mat	a7cbdcb774f5048f945f5665a3ed9f9e
+sub-06/recall/sub-06_stimulilistrun2.mat	074a6cecca177e74e096dd0bdc56351a
+sub-06/recall/sub-06_RecallEvents.mat	18f8b3a1c4f36f21406a5d01bf45093e
+sub-07/recall/sub-07_stimulilistrun1.mat	4b22e513474b592ef7d6063ba4dda3d2
+sub-07/recall/sub-07_stimulilistrun2.mat	ee0657ebd2b572c14ad92c43ef0532fb
+sub-07/recall/sub-07_RecallEvents.mat	219b18305ddb168f77132eeefc8c96e5
+sub-08/recall/sub-08_stimulilistrun1.mat	2f470b24c4f8c213bbcbe32f16cc6695
+sub-08/recall/sub-08_stimulilistrun2.mat	70628e4f936acf743ddba0844b388bc3
+sub-08/recall/sub-08_RecallEvents.mat	f400e20baff189d9dacffd532ea96e66
+sub-09/recall/sub-09_stimulilistrun1.mat	683627f9621e477663785fafd36e4979
+sub-09/recall/sub-09_stimulilistrun2.mat	4a974c4ca314eab5353a32c68eef9ac5
+sub-09/recall/sub-09_RecallEvents.mat	724abb1f6c5cc2f54edf43098a120250
+sub-10/recall/sub-10_stimulilistrun1.mat	0e6c5774f2cbee973334efaa84a002b5
+sub-10/recall/sub-10_stimulilistrun2.mat	caeee6721a81e28a8bcc6f34ac02ed05
+sub-10/recall/sub-10_RecallEvents.mat	fc7ebfae872f380926808385c981e6d1
+sub-11/recall/sub-11_stimulilistrun1.mat	19b9d3aecc42426e8ec0222394c2ca10
+sub-11/recall/sub-11_stimulilistrun2.mat	375d92eb8958866b4e710545be436a16
+sub-11/recall/sub-11_RecallEvents.mat	ff021d2cea893b2877b4483cd5bde497
+sub-12/recall/sub-12_stimulilistrun1.mat	1ced34d7355d1fb2a31de3b7bc75e4cd
+sub-12/recall/sub-12_stimulilistrun2.mat	24b9aa123e0720b57a441192a15cb91e
+sub-12/recall/sub-12_RecallEvents.mat	1a5bbeb0fcb8d42f68ded87a27e3378f
+sub-13/ses-implant1/recall/sub-13_ses-implant1_stimulilistrun1.mat	4e675cc59afd3aed13c5a86ad341be30
+sub-13/ses-implant1/recall/sub-13_ses-implant1_stimulilistrun2.mat	57b150a803b01e439f020c8323e95d31
+sub-13/ses-implant1/recall/sub-13_ses-implant1_RecallEvents.mat	336cce1e5e1b25188ec8246cf92db39d
+sub-13/ses-implant2/recall/sub-13_ses-implant2_stimulilistrun1.mat	a0168df21cd9d01647b506302481ae86
+sub-13/ses-implant2/recall/sub-13_ses-implant2_stimulilistrun2.mat	7de28b361f677945f88e2400123b4bc1
+sub-13/ses-implant2/recall/sub-13_ses-implant2_RecallEvents.mat	934e57f520dadd8bf2af3a69fda15182
+sub-14/recall/sub-14_stimulilistrun1.mat	61aba4a2e67cb1472d7e10450dd7d6b0
+sub-14/recall/sub-14_stimulilistrun2.mat	40be3ec7a9d1b5fe3077db9dfebb3edb
+sub-14/recall/sub-14_RecallEvents.mat	a6621b90d9bde787181803076c3acbc0
+sub-15/recall/sub-15_stimulilistrun1.mat	8ca5073f7188ea45c980e9d3544ba794
+sub-15/recall/sub-15_stimulilistrun2.mat	4f72e955ef4e2487c0f5880cd1247d19
+sub-15/recall/sub-15_RecallEvents.mat	682bfbc89b67994503aba14497fe7374
+group/multivariate_pattern_analysis_and_recall_decoder/data/multivariate_pattern_all_visual_channels.mat	cc0f7c1c3d4b974b38818281eca979bd
+group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat	9ae2847f061be6a356e48676399feb27
+group/Ripple_detection/data/Recall_and_memory_search_periods.mat	361622367c6bdeb708003bb884707442
+group/Ripple_detection/figures/stats/recall_and_search_durations/recall_search_duration_in_each_patient.csv	a1714ff5bd466966a31ced753e576213
+group/Ripple_rate_and_psth_analyses/data/ripple_psth_data.mat	7fc8b64e832b8c376e420f12a5333119
+group/Ripple_triggered_averages-cortex_category_selective/data/RTA_category_selective_channels.mat	d19b97983456598c79ba20279e6d16d8
+group/Ripple_triggered_averages-hippocampus/data/RTA_hippocampus.mat	c7cd663bcf72bdead6470f10f491c07c
+group/Ripple_triggered_cortical_reactivation_across_visual_ROIs/data/RTA_all_visual_channels.mat	a0c0c02f76635ff1e7ae441f0f166f2a

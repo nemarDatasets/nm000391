@@ -269,7 +269,7 @@ def main():
                 put(n, dst)
         elif n.endswith('.csv'):
             put(n, f'{T}/group/{n[len(P):]}')
-    wt(f'{T}/group/file_map.tsv', ['path_in_this_dataset', 'zip_member', 'md5'], copied)
+    wt(f'{T}/group/file_map.tsv', ['path_in_this_dataset', 'md5'], [(r[0], r[2]) for r in copied])
     print('copied', len(copied), flush=True)
     # ---------- participants (Table S1, Science SM p.15) ----------
     S1 = {1: ('M', 28, 'Eng', 1, 68, 14, 6, 0), 2: ('M', 50, 'Spa', 1, 55, 15, 0, 0), 3: ('M', 38, 'Eng', 1, 51, 10, 1, 3),
@@ -280,11 +280,11 @@ def main():
     prow = []
     for i in range(1, 16):
         sx, age, lang, nimp, tot, vis, fa, pl = S1[i]
-        prow.append([f'sub-{i:02d}', f'SUB{i:02d}' + (';SUB13b' if i == 13 else ''), age, sx, {'Eng': 'English', 'Spa': 'Spanish'}[lang], nimp, tot, vis, fa, pl])
-    wt(f'{T}/participants.tsv', ['participant_id', 'paper_subject_id', 'age', 'sex', 'language', 'n_implants', 'n_analyzed_recording_sites',
+        prow.append([f'sub-{i:02d}', age, sx, {'Eng': 'English', 'Spa': 'Spanish'}[lang], nimp, tot, vis, fa, pl])
+    wt(f'{T}/participants.tsv', ['participant_id', 'age', 'sex', 'language', 'n_implants', 'n_analyzed_recording_sites',
                                  'n_visually_responsive_sites', 'n_face_selective_sites', 'n_place_selective_sites'], prow)
     wj(f'{T}/participants.json', {
-        'paper_subject_id': {'Description': 'Subject folder name in the authors\' release (SUB13b = second implantation of patient 13, here ses-implant2).'},
+        'participant_id': {'Description': 'Participant label, sub-01 to sub-15; one label per person.'},
         'age': {'Description': 'Age in years (Table S1, Norman et al. 2019 Supplementary Materials).', 'Units': 'year'},
         'sex': {'Description': 'Sex (Table S1).', 'Levels': {'M': 'male', 'F': 'female'}},
         'language': {'Description': 'Language of the task (Table S1 "Lang").'},
