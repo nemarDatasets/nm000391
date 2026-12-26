@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019)",
-  "description": "This derivative iEEG dataset repackages the data and analysis release accompanying Norman et al. (Science, 2019) on hippocampal sharp-wave ripples and visual episodic recollection. It covers 15 patients with intracranial electrodes who viewed photographs of famous faces and places and then freely recalled them aloud. It provides preprocessed hippocampal signals (three channels per patient, 500 Hz), ripple time tables, recall-event tables, and group-level results for ripple-triggered averages and multivariate pattern analyses.",
-  "methods_description": "Patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. Sharp-wave ripples were detected in a CA1/subicular hippocampal recording site in the 70-180 Hz band, with interictal discharges identified in the 25-60 Hz band. Ripple rate, ripple-triggered cortical activity and multivariate patterns in visual cortex were related to viewing and recall. Signals were preprocessed into EEGLAB structures using MATLAB and then exported to BrainVision format.",
+  "description": "Derivative iEEG dataset repackaging the data and analysis release of Norman et al. (Science, 2019) on hippocampal sharp-wave ripples and visual episodic recollection. It contains preprocessed hippocampal signals (three channels per patient at 500 Hz), ripple time tables, recall-event tables and group-level analysis results from 15 patients with intracranial electrodes who viewed famous faces and places and then freely recalled them aloud. Raw full intracranial recordings are not included.",
+  "methods_description": "Fifteen patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. Sharp-wave ripples were detected in a CA1/subicular hippocampal recording site in the 70-180 Hz band. Ripple rate, ripple-triggered cortical activity and multivariate patterns of visual cortex were related to viewing and recall. Signals were exported from EEGLAB structures to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -75,7 +75,7 @@
     {
       "identifier": "10.5281/zenodo.3259368",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -108,5 +108,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "acd57934de59d15798dc424f5cfa11eb643ddd56bc00b28bf64ef41bc4536e8b"
+  "source_hash": "2bb584892ca1c2b9693f46963374807f34f2b8fa66bbe3b7061f5e22833b1f0b"
 }
