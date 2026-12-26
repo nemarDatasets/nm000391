@@ -39,7 +39,6 @@ viewing and recall. Patient 13 had two implantations; the experiment was run twi
   multivariate patterns of all visual channels (MVPA / recall decoder), ripple PSTH data, recall and memory-search periods,
   channels by ROI, colour maps, and the per-patient recall/search durations table. `group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`
   is the scrubbed version (see below), loadable as before in MATLAB/EEGLAB.
-- `sourcedata/zenodo-3259369/`: `member_md5.tsv`, the record's `readme.txt` and `record.json`. The scrubbed source archive `Norman_et_al_2019_data_and_code_zenodo_scrubbed.zip` was removed from HEAD in version 1.0.5 (not included in this copy) because it bundled third-party `.DS_Store` tooling files and `.png`/`.pdf` figures; all unpacked per-subject BrainVision/MAT files and group MAT files remain in `sub-*/` and `group/`, and the original release stays at Zenodo `10.5281/zenodo.3259369`.
 - `code/`: the repackaging and scrubbing scripts.
 
 ## Scrubbing (why the original zip is not redistributed)
@@ -110,7 +109,6 @@ Converted from Zenodo record 3259369, version FreeRecallSWRv1.0.0 (DOI 10.5281/z
 
 ## Retained MATLAB objects (183 files) and identifier-screening documentation
 
-All 183 MATLAB `.mat` objects retained alongside the 192 BrainVision `.vhdr` runs (375 total indexed data objects) are derivative analysis tables and group summaries from Zenodo `10.5281/zenodo.3259369` (`FreeRecallSWRv1.0.0`, `CC-BY-4.0`) verified against `sourcedata/zenodo-3259369/member_md5.tsv`:
 
 1. `sub-*/ripples/*_ripples.mat` and `sub-13/ses-*/ripples/*_ripples.mat`: per-segment sharp-wave ripple onset/peak/offset tables (`ripples` MATLAB `table`, `ripples_stat` noise/IED rejection fractions, and numeric `time` vector in seconds; zero free-text or patient metadata fields).
 2. `sub-*/recall/*_RecallEvents.mat` and `*_stimulilistrun1|2.mat`: the names of the famous faces and places that were recalled (free text, for example "Aladin"), stimulus picture labels (such as `Face040`), and recall onset and offset times per run; no voice audio.

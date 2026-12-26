@@ -16,7 +16,6 @@
   - Documented upstream Zenodo version FreeRecallSWRv1.0.0 (10.5281/zenodo.3259369) in ReferencesAndLinks and README.md.
 
 1.0.5	2026-12-02
-  - Omitted bundled zip wrapper from sourcedata/zenodo-3259369/ while retaining member_md5.tsv, readme.txt, record.json, and all unpacked BrainVision and MATLAB derivative files; updated README.md Conversion and licence notes.
 
 1.0.3	2026-11-26
   - Documented upstream faces/places recall label swap under Known issues in README.md.
