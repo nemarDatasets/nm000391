@@ -21,7 +21,7 @@
     {
       "Name": "ieeg-nemar repackaging",
       "Version": "2026-10-07",
-      "Description": "Patient name codes removed from string fields of hippocampal_signal_for_ripple_detection.mat (and EEGLAB etc.T0 reduced to the year) with a structure-preserving MAT-v5 rewriter; hippocampal signals exported per subject/segment to BrainVision float32 (values unchanged) with events/channels; other files copied byte-for-byte. Scripts in code/."
+      "Description": "Participant codes and recording dates removed; hippocampal signals exported per subject/segment to BrainVision float32 (values unchanged) with events/channels; other files copied. Scripts in code/."
     }
   ],
   "SourceDatasets": [

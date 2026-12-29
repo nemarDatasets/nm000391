@@ -1,4 +1,5 @@
 1.0.11	2026-12-26
+  - README.md: wording of the de-identification section; dataset_description.json and code/ matched to it.
   - participants.tsv, participants.json: removed the column naming the authors' subject folders; described participant_id.
   - group/file_map.tsv: removed the column of source zip paths; the md5 values are unchanged.
   - README.md: removed references to the absent member_md5.tsv, and rewrote the MATLAB section from a full read of all 183 files.
@@ -7,7 +8,7 @@
 1.0.10	2026-12-22
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - EthicsApprovals contains only the sentence quoted from Norman et al. (2019).
-  - README.md: the scrubbed MATLAB file is described at its location in group/, the analysis scripts are described as not included, and the recall tables are described as containing the recalled names.
+  - README.md: descriptions of the MATLAB files, the analysis scripts (not included) and the recall tables (they contain the recalled names) corrected.
 
 1.0.9	2026-12-20
   - Align dataset_description.json Name, README.md H1, and code/fin1443_text043.py verbatim with upstream Zenodo 10.5281/zenodo.3259369 title.

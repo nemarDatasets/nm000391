@@ -30,26 +30,22 @@ viewing and recall. Patient 13 had two implantations; the experiment was run twi
   channels) carry the 70-180 Hz ripple band, `IED` the 25-60 Hz band used to detect interictal discharges (authors'
   `detect_SWR_events_in_hippocampus.m`; measured over all 192 recordings: at least 98% and 97% of the power in-band).
 - Patient 13: `sub-13/ses-implant1` (first implantation) and `sub-13/ses-implant2` (second implantation).
-- `sub-XX/ripples/*_ripples.mat`: the authors' ripple-time tables per segment and run (MATLAB `table` objects, byte-identical;
+- `sub-XX/ripples/*_ripples.mat`: the authors' ripple-time tables per segment and run (MATLAB `table` objects, unchanged;
   open in MATLAB R2018b or later) with ripple statistics (`ripples_stat`: fractions rejected as noise and as interictal discharges) and the time axis.
 - `sub-XX/recall/*_RecallEvents.mat`, `*_stimulilistrun1.mat`, `*_stimulilistrun2.mat`: the authors' recall-event tables
-  (struct `RecallEvents.run1|run2.faces|places`, cell arrays with 4 columns per recall event) and stimulus lists, byte-identical.
-- `group/`: group-level data of each analysis folder, byte-identical (`group/file_map.tsv` gives the md5 of every MATLAB file and of the recall/search durations table):
+  (struct `RecallEvents.run1|run2.faces|places`, cell arrays with 4 columns per recall event) and stimulus lists, unchanged.
+- `group/`: group-level data of each analysis folder, signals and results unchanged (`group/file_map.tsv` gives the md5 of every MATLAB file and of the recall/search durations table):
   ripple-triggered averages in hippocampus (`RTA_hippocampus.mat`, MATLAB v7.3), in category-selective and all visual channels,
   multivariate patterns of all visual channels (MVPA / recall decoder), ripple PSTH data, recall and memory-search periods,
-  and the per-patient recall/search durations table (CSV). `group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`
-  is the scrubbed version (see below), loadable as before in MATLAB/EEGLAB.
-- `code/`: the repackaging and scrubbing scripts, kept as a record of the original build. They refer to `sourcedata/` files that are not in this copy.
+  and the per-patient recall/search durations table (CSV). The files load
+  in MATLAB/EEGLAB as before.
+- `code/`: the repackaging scripts, kept as a record of the original build, without the details of the de-identification step. They refer to `sourcedata/` files that are not in this copy.
 
-## Scrubbing (why the original zip is not redistributed)
-The original zip is **not redistributed** here because one member, `Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`,
-carries patient name codes (initials-style codes in the authors' clinical file paths, in the EEGLAB fields `comments`,
-`chaninfo.filename` and `history`) and the recording start date (`etc.T0`). In this copy that member was rewritten (`group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`):
-each name code was replaced by the subject label (`sub-XX`; `sub-13b` = second implantation of patient 13) and `etc.T0` was reduced to the
-year (`[YYYY 1 1 0 0 0]`); 768 string/date fields changed. Everything else in that file is unchanged: a comparison of all
-50,272 values found 0 differences besides the scrubbed fields, and no code remains (case-insensitive check).
-The other 182 MATLAB files are byte-identical to the files in the original release; `group/file_map.tsv` gives the md5 of each
-(original zip md5 6da005f0262e9c10b4de224a2cb6657b per Zenodo).
+## De-identification
+Participant codes and recording dates were removed from this copy: codes are replaced by the subject labels (`sub-XX`; `sub-13b` = the
+second implantation of patient 13), and dates are reduced to the year. No signal, event, ripple time or result was changed.
+`group/file_map.tsv` gives the md5 of every MATLAB file in this copy. The section on the retained MATLAB files below describes the check for
+remaining identifiers.
 
 ## Known issues
 
@@ -92,7 +88,7 @@ Yitzhak Norman, Erin M. Yeagle, Simon Khuvis, Michal Harel, Ashesh D. Mehta, Raf
 
 ## Conversion
 
-- Derivative BIDS packaging of Zenodo `10.5281/zenodo.3259369` (`FreeRecallSWRv1.0.0`): hippocampal bipolar signals (3 channels, 500 Hz) exported losslessly as float32 BrainVision runs (`sub-*/ieeg/`, 192 recordings across 15 participants / 16 implant sessions), alongside unpacked per-subject ripple/recall tables (`sub-*/ripples/`, `sub-*/recall/`) and scrubbed group MAT files (`group/`).
+- Derivative BIDS packaging of Zenodo `10.5281/zenodo.3259369` (`FreeRecallSWRv1.0.0`): hippocampal bipolar signals (3 channels, 500 Hz) exported losslessly as float32 BrainVision runs (`sub-*/ieeg/`, 192 recordings across 15 participants / 16 implant sessions), alongside unpacked per-subject ripple/recall tables (`sub-*/ripples/`, `sub-*/recall/`) and group MAT files (`group/`).
 
 ## Licence and ethics status
 
@@ -113,6 +109,6 @@ All 183 MATLAB files at the current revision were read in full on 2026-12-26 (18
 
 1. `sub-*/ripples/*_ripples.mat` and `sub-13/ses-*/ripples/*_ripples.mat` (128 files): ripple onset, peak and offset tables, rejection fractions, and a time vector in seconds.
 2. `sub-*/recall/` and `sub-13/ses-*/recall/` (48 files): `*_RecallEvents.mat` holds the names of the famous faces and places that were recalled (free text, for example "Aladin") with onset and offset times; `*_stimulilistrun1.mat` and `*_stimulilistrun2.mat` hold picture labels such as `Face040`. There is no voice audio.
-3. `group/` (7 files): group-level arrays with electrode names, anatomical region labels and event labels. `group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat` is the scrubbed file described above.
+3. `group/` (7 files): group-level arrays with electrode names, anatomical region labels and event labels.
 
-What the text values do contain: the authors' own workstation folder paths, in which patient codes are replaced by `sub-XX` labels, and one toolbox folder path that includes a short form of an author's first name. Each file header also gives the 2019 date on which the authors saved the file, which is not a recording date.
+What the text values do contain: the authors' own workstation folder paths and one toolbox folder path that includes a short form of an author's first name. Each file header also gives the 2019 date on which the authors saved the file, which is not a recording date.

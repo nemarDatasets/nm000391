@@ -4,7 +4,7 @@ import os, json, shutil, glob, collections, re
 ROOT = '<PATH_TO_DATA>'
 W = f'{ROOT}<PATH_TO_DATA>'; T = f'{W}/bids'; FIN = f'{W}/finisher'
 H = f'{ROOT}/harness'
-bs = json.load(open(f'{FIN}/build_summary.json')); sr = json.load(open(f'{FIN}/scrub_report.json'))
+bs = json.load(open(f'{FIN}/build_summary.json'))
 paper = ('Norman Y, Yeagle EM, Khuvis S, Harel M, Mehta AD, Malach R. Hippocampal sharp-wave ripples linked to visual episodic '
          'recollection in humans. Science 365(6454):eaax1030 (2019). doi:10.1126/science.aax1030')
 funding = 'Supported by U.S.-Israel Binational Foundation grant 2017015 (R.M. and A.D.M.) and a CIFAR Tanenbaum Fellowship (R.M.).'
@@ -19,7 +19,7 @@ dd = {
          'Description': 'Authors\' preprocessing of the intracranial recordings into EEGLAB structures (bipolar hippocampal montage, 500 Hz), ripple detection (folder name: hamming window, 2-4 SD thresholds, 70-180 Hz ripple band, 20/30 ms duration criteria), ripple-triggered averages, ripple rate/PSTH analyses and multivariate pattern analysis, as released with the article (Zenodo 3259369 readme).',
          'CodeURL': 'https://doi.org/10.5281/zenodo.3259369'},
         {'Name': 'ieeg-nemar repackaging', 'Version': '2026-10-07',
-         'Description': 'Patient name codes removed from string fields of hippocampal_signal_for_ripple_detection.mat (and EEGLAB etc.T0 reduced to the year) with a structure-preserving MAT-v5 rewriter; hippocampal signals exported per subject/segment to BrainVision float32 (values unchanged) with events/channels; other files copied byte-for-byte. Scripts in code/.'}],
+         'Description': 'Participant codes and recording dates removed; hippocampal signals exported per subject/segment to BrainVision float32 (values unchanged) with events/channels; other files copied. Scripts in code/.'}],
     'SourceDatasets': [{'DOI': 'doi:10.5281/zenodo.3259369', 'Version': 'FreeRecallSWRv1.0.0'}],
     'HowToAcknowledge': 'Please cite ' + paper + ', and the data/code release doi:10.5281/zenodo.3259369.',
     'ReferencesAndLinks': ['https://doi.org/10.1126/science.aax1030', 'https://doi.org/10.5281/zenodo.3259369',
@@ -67,28 +67,23 @@ viewing and recall. Patient 13 had two implantations; the experiment was run twi
   EEGLAB channel-location content (coordinate space and units not stated in the release, so `Other` / `n/a`).
   Units: the release does not state them; EEGLAB data are conventionally microvolts.
 - Patient 13: `sub-13/ses-implant1` (first implantation) and `sub-13/ses-implant2` (second implantation).
-- `sub-XX/ripples/*_ripples.mat`: the authors' ripple-time tables per segment and run (MATLAB `table` objects, byte-identical;
+- `sub-XX/ripples/*_ripples.mat`: the authors' ripple-time tables per segment and run (MATLAB `table` objects, unchanged;
   open in MATLAB R2018b or later) with ripple statistics (`ripples_stat`: fractions rejected as noise and as interictal discharges) and the time axis.
 - `sub-XX/recall/*_RecallEvents.mat`, `*_stimulilistrun1.mat`, `*_stimulilistrun2.mat`: the authors' recall-event tables
-  (struct `RecallEvents.run1|run2.faces|places`, cell arrays with 4 columns per recall event) and stimulus lists, byte-identical.
-- `group/`: group-level data of each analysis folder, byte-identical (`group/file_map.tsv` maps every file to its zip member and md5):
+  (struct `RecallEvents.run1|run2.faces|places`, cell arrays with 4 columns per recall event) and stimulus lists, unchanged.
+- `group/`: group-level data of each analysis folder, signals and results unchanged (`group/file_map.tsv` maps every file to its zip member and md5):
   ripple-triggered averages in hippocampus (`RTA_hippocampus.mat`, MATLAB v7.3), in category-selective and all visual channels,
   multivariate patterns of all visual channels (MVPA / recall decoder), ripple PSTH data, recall and memory-search periods,
-  channels by ROI, colour maps, and the per-patient recall/search durations table. `group/Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`
-  is the scrubbed version (see below), loadable as before in MATLAB/EEGLAB.
+  channels by ROI, colour maps, and the per-patient recall/search durations table. The files load
+  in MATLAB/EEGLAB as before.
 - `sourcedata/zenodo-3259369/`: `{os.path.basename(glob.glob(T + '/sourcedata/zenodo-3259369/*.zip')[0])}` (all 637 zip members incl. the authors' code
   and figures), `member_md5.tsv`, the record's `readme.txt` and `record.json`.
-- `code/`: the repackaging and scrubbing scripts.
+- `code/`: the repackaging scripts, without the details of the de-identification step.
 
-## Scrubbing (why the original zip is not redistributed)
-The original zip is **not redistributed** here because one member, `Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat`,
-carries patient name codes (initials-style codes in the authors' clinical file paths, in the EEGLAB fields `comments`,
-`chaninfo.filename` and `history`) and the recording start date (`etc.T0`). In the zip under `sourcedata/` that member was rewritten:
-each name code was replaced by the subject label (`sub-XX`; `sub-13b` = second implantation of patient 13) and `etc.T0` was reduced to the
-year (`[YYYY 1 1 0 0 0]`); {sr['edits']} string/date fields changed. Everything else in that file is unchanged: a comparison of all
-{sr['compared_leaves']:,} values found {sr['n_differences']} differences besides the scrubbed fields, and no code remains (case-insensitive check).
-All other 636 members are byte-identical to the original release: `member_md5.tsv` gives the md5 of every member in the original zip and
-in the scrubbed zip (original zip md5 6da005f0262e9c10b4de224a2cb6657b per Zenodo).
+## De-identification
+Participant codes and recording dates were removed from this copy: codes are replaced by the subject labels (`sub-XX`; `sub-13b` = the
+second implantation of patient 13), and dates are reduced to the year. No signal, event, ripple time or result was changed.
+`member_md5.tsv` gives the md5 of every zip member.
 
 ## How to load
 ```python
@@ -108,5 +103,5 @@ CC-BY-4.0 (Zenodo record). Cite {paper} and doi:10.5281/zenodo.3259369. Third-pa
 (EEGLAB-dependent scripts, DRtoolbox, superbar, export_fig; see the record readme).
 """
 open(f'{T}/README.md', 'w').write(readme)
-open(f'{T}/CHANGES', 'w').write('1.0.0 2026-10-07\n  - Processed-data release of Zenodo 3259369 (FreeRecallSWRv1.0.0): name codes scrubbed, hippocampal signals as BrainVision, per-subject and group files.\n')
+open(f'{T}/CHANGES', 'w').write('1.0.0 2026-10-07\n  - Processed-data release of Zenodo 3259369 (FreeRecallSWRv1.0.0): de-identified, hippocampal signals as BrainVision, per-subject and group files.\n')
 print('TEXT_OK ethics=' + ('yes' if ETHICS else 'pending'))

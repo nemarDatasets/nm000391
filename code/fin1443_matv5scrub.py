@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""FINISHER 014/043: minimal, structure-preserving string scrub of a MATLAB v5 MAT file.
+"""FINISHER 014/043: minimal, structure-preserving editor for strings and dates in a MATLAB v5 MAT file.
 Parses every compressed top-level miMATRIX, walks structs/cells, rewrites only
  (a) char arrays that contain one of the given tokens (token -> replacement; dims and all enclosing sizes recomputed), and
- (b) numeric fields whose struct path matches a date rule (EEGLAB etc.T0 -> [year 1 1 0 0 0]).
+ (b) numeric date vectors in the struct fields named by the caller -> [year 1 1 0 0 0].
 Every other subelement is re-emitted byte-for-byte. Self-test: a no-edit pass reproduces the decompressed streams exactly.
-API: scrub(src_bytes, mapping, date_fields=('T0',)) -> (new_bytes, edits)"""
+API: scrub(src_bytes, mapping, date_fields=()) -> (new_bytes, edits)"""
 import struct, zlib, re
 import numpy as np
 
@@ -123,7 +123,7 @@ def char_edit(ctyp, cdata, dims, path, ctx):
 
 
 def date_edit(path, node, ctx):
-    """EEGLAB etc.T0 = [Y M D h m s] -> keep year only: [Y 1 1 0 0 0] (same storage type)."""
+    """[Y M D h m s] -> keep year only: [Y 1 1 0 0 0] (same storage type)."""
     # parts: flags, dims, name, real
     real = node.parts[3]
     typ, data, raw, _ = elem(real, 0)
@@ -135,7 +135,7 @@ def date_edit(path, node, ctx):
     ctx['edits'].append({'path': path, 'before_masked': f'[{before[0]} <month> <day> <time>]', 'after': str(v.tolist())})
 
 
-def scrub(src, mapping, date_fields=('T0',), selftest=True):
+def scrub(src, mapping, date_fields=(), selftest=True):
     """mapping: token -> replacement (case-sensitive, longest first)."""
     toks = sorted(mapping, key=len, reverse=True)
     ctx = {'map': mapping, 'rx': re.compile('|'.join(map(re.escape, toks))) if toks else re.compile('(?!x)x'),

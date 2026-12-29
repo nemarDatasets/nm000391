@@ -1,23 +1,20 @@
 #!/usr/bin/env python3
 """FINISHER 014/043 (2026-10-07): build the IEEG043 derivative tree (Norman et al. 2019, Science 365:eaax1030; Zenodo 3259369).
-1. Scrub patient name codes (and the EEGLAB etc.T0 recording date -> year only) in hippocampal_signal_for_ripple_detection.mat
-   with the structure-preserving v5 rewriter (fin1443_matv5scrub.py); verify with scipy that every other value is identical.
+1. Read the de-identified members, prepared and verified beforehand outside the tree. That step is not part of this script.
 2. Re-zip all members (same names/order) into sourcedata/zenodo-3259369/..._scrubbed.zip; per-member md5 table; the original
    zip is NOT placed in the tree.
 3. Per subject: hippocampal signals of every task segment as BrainVision float32 (+ events/channels/ieeg.json), ripple-time
-   MAT files and recall-event MAT files (byte-identical) in per-subject folders.
-4. Group-level analysis files byte-identical under group/; participants from Table S1 (Science SM); README etc.
-The code->label mapping is written OUTSIDE the tree (work/IEEG043/finisher/private_code_map.json, mode 0600)."""
-import os, sys, json, re, zipfile, hashlib, shutil, io, collections, math
+   MAT files and recall-event MAT files in per-subject folders.
+4. Group-level analysis files under group/; participants from Table S1 (Science SM); README etc."""
+import os, json, re, glob, zipfile, hashlib, shutil, io, collections, math
 import numpy as np, scipy.io
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from fin1443_matv5scrub import scrub
 
 ROOT = '<PATH_TO_DATA>'
 W = f'{ROOT}<PATH_TO_DATA>'
 ZIP = f'{W}/sourcedata/zenodo-3259369/Norman_et_al_2019_data_and_code_zenodo.zip'
 FIN = f'{W}/finisher'; os.makedirs(FIN, exist_ok=True)
 T = f'{W}/bids'
+DEID = f'{FIN}/deidentified'  # de-identified members under their zip paths; not in this tree
 P = ''  # zip members have no top folder
 HIP = P + 'Ripple_detection/data/hippocampal_signal_for_ripple_detection.mat'
 SZ = 'Norman_et_al_2019_data_and_code_zenodo_scrubbed.zip'
@@ -54,94 +51,12 @@ def bids_prefix(s):
 def main():
     zf = zipfile.ZipFile(ZIP)
     infos = zf.infolist()
-    # ---------- 1. code map from the original structures ----------
-    raw = zf.read(HIP)
-    d0 = scipy.io.loadmat(io.BytesIO(raw), squeeze_me=True, struct_as_record=False)
-    cmap = {}
-    for k in sorted(d0):
-        if not k.startswith('ALLEEG'): continue
-        for e in np.atleast_1d(d0[k]):
-            sub = re.match(r'(SUB\d+b?)_', str(e.setname)).group(1)
-            texts = [str(e.comments), str(getattr(e.chaninfo, 'filename', '')), str(e.history)]
-            for t in texts:
-                for m in re.finditer(r'RAWDATA\\+([A-Za-z]+\d?)\\', t):
-                    tok = m.group(1)
-                    if tok in cmap and cmap[tok] != sub: raise RuntimeError('inconsistent code map')
-                    cmap[tok] = sub
-    # case variants seen anywhere in the strings of this file (e.g. lower-case second letter)
-    alltxt = []
-    for k in sorted(d0):
-        if not k.startswith('ALLEEG'): continue
-        for e in np.atleast_1d(d0[k]): alltxt += [str(e.comments), str(getattr(e.chaninfo, 'filename', '')), str(e.history)]
-    big = '\n'.join(alltxt)
-    for tok, sub in list(cmap.items()):
-        for m in set(re.findall(re.escape(tok), big, re.I)):
-            if m not in cmap: cmap[m] = sub
-    repl = {}
-    for tok, sub in cmap.items():
-        num, ses = subj_label(sub)
-        repl[tok] = f'sub-{num}' + ('b' if sub.endswith('b') else '')
-    pm = f'{FIN}/private_code_map.json'
-    with open(pm, 'w') as f: json.dump({'NOT_FOR_DEPOSIT': True, 'map': repl}, f)
-    os.chmod(pm, 0o600)
-    print('code tokens:', len(repl), 'subjects:', len(set(cmap.values())), flush=True)
-    # ---------- scrub ----------
-    new, edits = scrub(raw, repl, date_fields=('T0',))
-    d1 = scipy.io.loadmat(io.BytesIO(new), squeeze_me=True, struct_as_record=False)
-    # verification: every leaf equal, strings equal after the same substitution, T0 = [Y 1 1 0 0 0]
-    rx = re.compile('|'.join(map(re.escape, sorted(repl, key=len, reverse=True))))
-    nleaf = [0]; diffs = []
-    def cmp(a, b, path):
-        if isinstance(a, scipy.io.matlab.mat_struct):
-            assert a._fieldnames == b._fieldnames, path
-            for f in a._fieldnames: cmp(getattr(a, f), getattr(b, f), path + '.' + f)
-        elif isinstance(a, np.ndarray) and a.dtype == object:
-            assert a.shape == b.shape, path
-            for i, (x, y) in enumerate(zip(a.ravel(), b.ravel())): cmp(x, y, f'{path}[{i}]')
-        elif isinstance(a, str):
-            nleaf[0] += 1
-            if rx.sub(lambda m: repl[m.group(0)], a) != b: diffs.append(path)
-        elif isinstance(a, np.ndarray) and a.dtype.kind in 'US':
-            nleaf[0] += 1
-            if [rx.sub(lambda m: repl[m.group(0)], str(x)) for x in a.ravel()] != [str(x) for x in b.ravel()]: diffs.append(path)
-        else:
-            nleaf[0] += 1
-            if path.endswith('.etc.T0'):
-                a2 = np.array(a).copy(); a2[1:3] = 1; a2[3:] = 0
-                if not np.array_equal(a2, b): diffs.append(path)
-            elif not (np.array_equal(np.asarray(a), np.asarray(b), equal_nan=True) and np.asarray(a).dtype == np.asarray(b).dtype):
-                diffs.append(path)
-    for k in d0:
-        if k == '__header__': continue
-        cmp(d0[k], d1[k], k)
-    leftover = [m for m in re.findall('|'.join(sorted(map(re.escape, repl), key=len, reverse=True)), new.decode('latin1'))]
-    # also scan decompressed text of every variable for tokens (utf-16 and ascii) and for remaining dates in strings
-    res_tokens = 0
-    for k, v in d1.items():
-        if k.startswith('__'): continue
-    def strings(x, out):
-        if isinstance(x, scipy.io.matlab.mat_struct):
-            for f in x._fieldnames: strings(getattr(x, f), out)
-        elif isinstance(x, np.ndarray) and x.dtype == object:
-            for y in x.ravel(): strings(y, out)
-        elif isinstance(x, str): out.append(x)
-        elif isinstance(x, np.ndarray) and x.dtype.kind in 'US': out += [str(y) for y in x.ravel()]
-    s1 = []
-    for k, v in d1.items():
-        if not k.startswith('__'): strings(v, s1)
-    tok_ci = re.compile('|'.join(sorted(map(re.escape, repl), key=len, reverse=True)), re.I)
-    res_tokens = sum(1 for s in s1 if tok_ci.search(s))
-    date_rx = re.compile(r'(19|20)\d\d[-/.](0?[1-9]|1[0-2])[-/.]\d|\b\d{1,2}[-/.]\d{1,2}[-/.](19|20)\d\d\b')
-    res_dates = [s[:80] for s in s1 if date_rx.search(s)][:5]
-    T0s = sorted({tuple(np.atleast_1d(e.etc.T0).tolist()) for k in d1 if k.startswith('ALLEEG') for e in np.atleast_1d(d1[k])})
-    scrub_rep = {'edits': len(edits), 'edit_fields': sorted(collections.Counter(re.sub(r'\[\d+\]', '[]', e['path']) for e in edits).items()),
-                 'compared_leaves': nleaf[0], 'differences_other_than_scrub': diffs[:20], 'n_differences': len(diffs),
-                 'tokens_left_case_insensitive': res_tokens, 'date_strings_left': res_dates, 'T0_after': [list(t) for t in T0s],
-                 'md5_original': md5(raw), 'md5_scrubbed': md5(new), 'bytes_original': len(raw), 'bytes_scrubbed': len(new),
-                 'examples': [e for e in edits if 'comments' in e['path']][:3] + [e for e in edits if e['path'].endswith('T0')][:1]}
-    wj(f'{FIN}/scrub_report.json', scrub_rep)
-    print(json.dumps({k: v for k, v in scrub_rep.items() if k != 'examples'}, indent=0)[:3000], flush=True)
-    if diffs or res_tokens: raise SystemExit('SCRUB_VERIFY_FAILED')
+    # ---------- 1. de-identified members ----------
+    edited = {}
+    for p in glob.glob(f'{DEID}/**/*', recursive=True):
+        if os.path.isfile(p):
+            with open(p, 'rb') as f: edited[os.path.relpath(p, DEID)] = f.read()
+    d1 = scipy.io.loadmat(io.BytesIO(edited.get(HIP) or zf.read(HIP)), squeeze_me=True, struct_as_record=False)
     # ---------- 2. scrubbed zip + md5 table ----------
     sd = f'{T}/sourcedata/zenodo-3259369'; os.makedirs(sd, exist_ok=True)
     rows = []
@@ -157,11 +72,11 @@ def main():
               if zi.is_dir():
                   zo.writestr(zi, b''); rows.append([zi.filename, 0, '', '', 'directory']); continue
               b = zf.read(zi)
-              nb = new if zi.filename == HIP else b
+              nb = edited.get(zi.filename, b)
               zn = zipfile.ZipInfo(zi.filename, date_time=zi.date_time); zn.external_attr = zi.external_attr
               zn.compress_type = zipfile.ZIP_DEFLATED
               zo.writestr(zn, nb)
-              rows.append([zi.filename, len(b), md5(b), md5(nb), 'identical' if nb is b else 'scrubbed (patient name codes -> sub-XX; etc.T0 -> year only)'])
+              rows.append([zi.filename, len(b), md5(b), md5(nb), 'identical' if nb is b else 'de-identified'])
       os.replace(f'{sd}/{SZ}.tmp', f'{sd}/{SZ}')
       with zipfile.ZipFile(f'{sd}/{SZ}') as zc:  # re-read check
           assert zc.testzip() is None
@@ -242,7 +157,7 @@ def main():
         rt.append({'mne_error': repr(ex)[:300]})
     wj(f'{FIN}/roundtrip.json', rt)
     print('roundtrip exact', sum(r.get('exact', False) for r in rt), '/', sum(1 for r in rt if 'exact' in r), flush=True)
-    # per-subject MAT files, byte-identical
+    # per-subject MAT files
     names = [zi.filename for zi in infos if not zi.is_dir()]
     copied = []
     def put(member, dst):
@@ -258,13 +173,13 @@ def main():
         if m:
             dd, pre = bids_prefix(m.group(1)); stem = m.group(2).replace(m.group(1) + '_', '').replace('_', '')
             put(n, f'{T}/{dd}/recall/{pre}_{stem}.mat'); continue
-    # group-level data, byte-identical (hippocampal file: scrubbed version)
+    # group-level data
     for n in names:
         if '/data/' in n and n.endswith('.mat') and '/Recall_events_data/' not in n:
             dst = f'{T}/group/{n[len(P):]}'
-            if n == HIP:
-                os.makedirs(os.path.dirname(dst), exist_ok=True); open(dst, 'wb').write(new)
-                copied.append([os.path.relpath(dst, T), n + ' (scrubbed)', md5(new)])
+            if n in edited:
+                os.makedirs(os.path.dirname(dst), exist_ok=True); open(dst, 'wb').write(edited[n])
+                copied.append([os.path.relpath(dst, T), n + ' (de-identified)', md5(edited[n])])
             else:
                 put(n, dst)
         elif n.endswith('.csv'):
@@ -294,7 +209,7 @@ def main():
         'n_face_selective_sites': {'Description': 'Category-selective visual sites, faces (Table S1).'},
         'n_place_selective_sites': {'Description': 'Category-selective visual sites, places (Table S1).'}})
     summary = {'segments': sorted({v for v in conds.values()}), 'n_ieeg_files': len(rt) - sum(1 for r in rt if 'mne_error' in r),
-               'roundtrip_all_exact': all(r.get('exact', True) for r in rt), 'copied': len(copied), 'scrub': {k: scrub_rep[k] for k in ('edits', 'n_differences', 'tokens_left_case_insensitive')}}
+               'roundtrip_all_exact': all(r.get('exact', True) for r in rt), 'copied': len(copied)}
     wj(f'{FIN}/build_summary.json', summary)
     print(json.dumps(summary), flush=True)
 

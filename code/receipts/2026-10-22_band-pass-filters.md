@@ -11,11 +11,11 @@
 - Upstream: Zenodo [10.5281/zenodo.3259369](https://doi.org/10.5281/zenodo.3259369) (FreeRecallSWRv1.0.0, the only
   version), zip md5 `6da005f0262e9c10b4de224a2cb6657b` (`sourcedata/zenodo-3259369/record.json`).
 - Cut-offs stated by the authors in two places:
-  - `filter_parameters` in `hippocampal_signal_for_ripple_detection.mat` (zip member `Ripple_detection/data/`, scrubbed
+  - `filter_parameters` in `hippocampal_signal_for_ripple_detection.mat` (zip member `Ripple_detection/data/`,
     copy in `group/`, md5 in `group/file_map.tsv`): `ripple_band` [70 180], `IED_frequency_band` [25 60], Hamming FIR of
     order 330 at 500 Hz. Printed by the script below.
   - `Ripple_detection/detect_SWR_events_in_hippocampus.m` (zip member, md5 `a8a93a8f048bdad16e79a452df4f730d`, identical
-    in the original and scrubbed zip per `sourcedata/zenodo-3259369/member_md5.tsv`), lines 4-6: "(1) hippocampal
+    to the original per `sourcedata/zenodo-3259369/member_md5.tsv`), lines 4-6: "(1) hippocampal
     (CA1/subiculum) ripple band (70-180 Hz) (2) common average of all iEEG cahnnels (filtered between 70-180 Hz for control
     detection) (3) hippocampal IED band (25-60 Hz)"; lines 48-50 map these to channels 1-3; lines 66-71 read
     `filter_parameters`.
