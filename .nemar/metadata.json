@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019): intracranial EEG of 15 epilepsy patients who viewed and recalled faces and places",
-  "description": "A BIDS derivative iEEG dataset from 15 epilepsy patients with intracranial electrodes who viewed photographs of famous faces and places and then freely recalled them aloud. It contains preprocessed hippocampal signals (three channels per patient, 500 Hz), detected sharp-wave ripple times, recall-event tables, and group-level analysis results. These support analyses linking hippocampal ripples to visual episodic recollection.",
-  "methods_description": "Patients with intracranial electrodes viewed famous faces and places and then freely recalled them. Hippocampal sharp-wave ripples were detected in a CA1/subicular site in the 70-180 Hz band. Signals were preprocessed in EEGLAB and MATLAB, with ripple-triggered averages, PSTH analyses and multivariate pattern analysis of visual cortex. The signals were exported to BrainVision format.",
+  "description": "This derivative iEEG dataset repackages the data and analysis release accompanying Norman et al. (2019), in which 15 epilepsy patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. It contains preprocessed hippocampal signals (three channels per patient, 500 Hz), detected sharp-wave ripple times, recall-event tables and group-level results. The data support analyses linking hippocampal sharp-wave ripples to visual episodic recollection and to visual cortex activity.",
+  "methods_description": "Patients with intracranial electrodes viewed photographs of famous faces and places and then freely recalled them aloud. Hippocampal sharp-wave ripples were detected in a CA1/subicular recording site from band-passed signals (70-180 Hz ripple band) sampled at 500 Hz. Ripple rate, ripple-triggered cortical activity and multivariate patterns of visual cortex were related to viewing and recall. Signals were processed with MATLAB, EEGLAB and the Mass Univariate ERP Toolbox, then exported to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -89,8 +89,7 @@
       "award_number": "2017015"
     },
     {
-      "funder_name": "CIFAR",
-      "award_title": "Tanenbaum Fellowship"
+      "funder_name": "CIFAR Tanenbaum Fellowship"
     }
   ],
   "resource_type_general": "Dataset",
@@ -113,5 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "12386d3ae5f8623d4585be24035fef4d935d799b8e55b3427e1f3110158038e5"
+  "source_hash": "5689f3790ef1c01666581c38f8f5dc1b2ad8bd2306b0e4d38746a6cd03125e17"
 }
