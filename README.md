@@ -1,4 +1,4 @@
-# Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019)
+# Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019): intracranial EEG of 15 epilepsy patients who viewed and recalled faces and places
 
 The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25.
 

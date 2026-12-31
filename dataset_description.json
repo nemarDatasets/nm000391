@@ -1,8 +1,8 @@
 {
-  "Name": "Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019)",
+  "Name": "Data related to the article: Y. Norman et al., Science 365, eaax1030 (2019): intracranial EEG of 15 epilepsy patients who viewed and recalled faces and places",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
-  "Version": "1.0.11",
+  "Version": "1.0.12",
   "License": "CC-BY-4.0",
   "Authors": [
     "Yitzhak Norman",

@@ -1,3 +1,6 @@
+1.0.12	2026-12-30
+  - Name and README title: added a description of the recordings to the title of the source. No recording, channel or event file changed.
+
 1.0.11	2026-12-26
   - README.md: wording of the de-identification section; dataset_description.json and code/ matched to it.
   - participants.tsv, participants.json: removed the column naming the authors' subject folders; described participant_id.
